@@ -1,0 +1,13 @@
+tech_id,tech_name,branch_id,status,inactive_since
+1,Luis Ortega,1,active,
+2,Kevin Brooks,2,active,
+3,Andre Wallace,3,active,
+4,Tom Becker,1,active,
+5,Jake Morales,2,active,
+6,Ryan Patel,3,active,
+7,Chris Nguyen,1,active,
+8,Marcus Hill,2,active,
+9,Derek Shaw,3,inactive,2026-11-20
+10,Sam Foster,1,active,
+11,Eli Turner,2,active,
+12,Nate Rivera,3,active,

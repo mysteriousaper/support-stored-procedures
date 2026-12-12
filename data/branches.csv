@@ -1,0 +1,4 @@
+branch_id,branch_name,state,utc_offset_hours,sales_tax_rate
+1,Phoenix,AZ,-7,0.086
+2,Dallas,TX,-6,0.0825
+3,San Diego,CA,-8,0.0775

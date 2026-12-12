@@ -1,0 +1,2860 @@
+line_id,invoice_id,description,qty,unit_price,line_total
+1,70001,General Pest - Quarterly,1,129.00,129.00
+2,70002,General Pest - Quarterly,1,129.00,129.00
+3,70002,Materials,1,15.00,15.00
+4,70003,Mosquito Treatment,1,79.00,79.00
+5,70003,Materials,1,35.00,35.00
+6,70004,Initial Service,1,199.00,199.00
+7,70004,Materials,1,25.00,25.00
+8,70005,Termite Inspection,1,95.00,95.00
+9,70005,Materials,1,60.00,60.00
+10,70006,General Pest - Quarterly,1,129.00,129.00
+11,70006,Trip charge,1,25.00,25.00
+12,70007,General Pest - Quarterly,1,129.00,129.00
+13,70007,Materials,1,60.00,60.00
+14,70008,Initial Service,1,199.00,199.00
+15,70009,Mosquito Treatment,1,79.00,79.00
+16,70009,Materials,1,25.00,25.00
+17,70010,General Pest - Quarterly,1,129.00,129.00
+18,70010,Materials,1,35.00,35.00
+19,70011,Rodent Exclusion,1,349.00,349.00
+20,70012,Mosquito Treatment,1,79.00,79.00
+21,70013,General Pest - Quarterly,1,129.00,129.00
+22,70014,General Pest - Quarterly,1,129.00,129.00
+23,70014,Materials,1,25.00,25.00
+24,70015,General Pest - Quarterly,1,129.00,129.00
+25,70015,Materials,1,60.00,60.00
+26,70015,Trip charge,1,25.00,25.00
+27,70016,Bed Bug Treatment,1,450.00,450.00
+28,70017,Termite Inspection,1,95.00,95.00
+29,70018,General Pest - Quarterly,1,129.00,129.00
+30,70019,Bed Bug Treatment,1,450.00,450.00
+31,70020,General Pest - Quarterly,1,129.00,129.00
+32,70020,Trip charge,1,25.00,25.00
+33,70021,General Pest - Quarterly,1,129.00,129.00
+34,70022,Initial Service,1,199.00,199.00
+35,70023,General Pest - Quarterly,1,129.00,129.00
+36,70023,Trip charge,1,25.00,25.00
+37,70024,General Pest - Quarterly,1,129.00,129.00
+38,70024,Materials,1,15.00,15.00
+39,70025,General Pest - Quarterly,1,129.00,129.00
+40,70026,General Pest - Quarterly,1,129.00,129.00
+41,70026,Materials,1,25.00,25.00
+42,70027,General Pest - Quarterly,1,129.00,129.00
+43,70027,Materials,1,35.00,35.00
+44,70028,Termite Inspection,1,95.00,95.00
+45,70029,Mosquito Treatment,1,79.00,79.00
+46,70029,Trip charge,1,25.00,25.00
+47,70030,Mosquito Treatment,1,79.00,79.00
+48,70031,General Pest - Quarterly,1,129.00,129.00
+49,70032,General Pest - Quarterly,1,129.00,129.00
+50,70033,General Pest - Quarterly,1,129.00,129.00
+51,70033,Materials,1,45.00,45.00
+52,70033,Trip charge,1,25.00,25.00
+53,70034,General Pest - Quarterly,1,129.00,129.00
+54,70035,Rodent Exclusion,1,349.00,349.00
+55,70035,Trip charge,1,25.00,25.00
+56,70036,Mosquito Treatment,1,79.00,79.00
+57,70037,Initial Service,1,199.00,199.00
+58,70038,Termite Inspection,1,95.00,95.00
+59,70039,General Pest - Quarterly,1,129.00,129.00
+60,70039,Trip charge,1,25.00,25.00
+61,70040,Bed Bug Treatment,1,450.00,450.00
+62,70040,Materials,1,60.00,60.00
+63,70040,Trip charge,1,25.00,25.00
+64,70041,Termite Inspection,1,95.00,95.00
+65,70042,Termite Inspection,1,95.00,95.00
+66,70043,Rodent Exclusion,1,349.00,349.00
+67,70044,General Pest - Quarterly,1,129.00,129.00
+68,70044,Materials,1,15.00,15.00
+69,70044,Trip charge,1,25.00,25.00
+70,70045,General Pest - Quarterly,1,129.00,129.00
+71,70046,Mosquito Treatment,1,79.00,79.00
+72,70046,Trip charge,1,25.00,25.00
+73,70047,General Pest - Quarterly,1,129.00,129.00
+74,70047,Trip charge,1,25.00,25.00
+75,70048,General Pest - Quarterly,1,129.00,129.00
+76,70048,Materials,1,45.00,45.00
+77,70049,Rodent Exclusion,1,349.00,349.00
+78,70050,General Pest - Quarterly,1,129.00,129.00
+79,70050,Materials,1,25.00,25.00
+80,70051,Mosquito Treatment,1,79.00,79.00
+81,70052,Initial Service,1,199.00,199.00
+82,70052,Trip charge,1,25.00,25.00
+83,70053,Initial Service,1,199.00,199.00
+84,70054,General Pest - Quarterly,1,129.00,129.00
+85,70054,Materials,1,25.00,25.00
+86,70055,General Pest - Quarterly,1,129.00,129.00
+87,70056,Rodent Exclusion,1,349.00,349.00
+88,70056,Trip charge,1,25.00,25.00
+89,70057,General Pest - Quarterly,1,129.00,129.00
+90,70058,Rodent Exclusion,1,349.00,349.00
+91,70058,Materials,1,35.00,35.00
+92,70059,General Pest - Quarterly,1,129.00,129.00
+93,70060,General Pest - Quarterly,1,129.00,129.00
+94,70061,Rodent Exclusion,1,349.00,349.00
+95,70062,General Pest - Quarterly,1,129.00,129.00
+96,70062,Trip charge,1,25.00,25.00
+97,70063,Initial Service,1,199.00,199.00
+98,70064,Termite Inspection,1,95.00,95.00
+99,70065,General Pest - Quarterly,1,129.00,129.00
+100,70065,Materials,1,45.00,45.00
+101,70066,Initial Service,1,199.00,199.00
+102,70067,General Pest - Quarterly,1,129.00,129.00
+103,70068,Initial Service,1,199.00,199.00
+104,70069,General Pest - Quarterly,1,129.00,129.00
+105,70070,Termite Inspection,1,95.00,95.00
+106,70071,General Pest - Quarterly,1,129.00,129.00
+107,70072,General Pest - Quarterly,1,129.00,129.00
+108,70072,Trip charge,1,25.00,25.00
+109,70073,Mosquito Treatment,1,79.00,79.00
+110,70074,General Pest - Quarterly,1,129.00,129.00
+111,70075,Initial Service,1,199.00,199.00
+112,70075,Trip charge,1,25.00,25.00
+113,70076,Mosquito Treatment,1,79.00,79.00
+114,70077,General Pest - Quarterly,1,129.00,129.00
+115,70077,Materials,1,45.00,45.00
+116,70077,Trip charge,1,25.00,25.00
+117,70078,Rodent Exclusion,1,349.00,349.00
+118,70078,Materials,1,15.00,15.00
+119,70079,Termite Inspection,1,95.00,95.00
+120,70080,General Pest - Quarterly,1,129.00,129.00
+121,70081,General Pest - Quarterly,1,129.00,129.00
+122,70081,Materials,1,35.00,35.00
+123,70082,General Pest - Quarterly,1,129.00,129.00
+124,70082,Materials,1,25.00,25.00
+125,70083,Initial Service,1,199.00,199.00
+126,70084,General Pest - Quarterly,1,129.00,129.00
+127,70085,Termite Inspection,1,95.00,95.00
+128,70086,General Pest - Quarterly,1,129.00,129.00
+129,70087,Initial Service,1,199.00,199.00
+130,70087,Materials,1,45.00,45.00
+131,70088,Mosquito Treatment,1,79.00,79.00
+132,70089,General Pest - Quarterly,1,129.00,129.00
+133,70089,Materials,1,60.00,60.00
+134,70090,General Pest - Quarterly,1,129.00,129.00
+135,70091,General Pest - Quarterly,1,129.00,129.00
+136,70092,Termite Inspection,1,95.00,95.00
+137,70092,Materials,1,45.00,45.00
+138,70093,General Pest - Quarterly,1,129.00,129.00
+139,70094,Initial Service,1,199.00,199.00
+140,70094,Materials,1,15.00,15.00
+141,70095,Termite Inspection,1,95.00,95.00
+142,70096,Bed Bug Treatment,1,450.00,450.00
+143,70097,Rodent Exclusion,1,349.00,349.00
+144,70097,Materials,1,45.00,45.00
+145,70097,Trip charge,1,25.00,25.00
+146,70098,Rodent Exclusion,1,349.00,349.00
+147,70098,Materials,1,25.00,25.00
+148,70099,General Pest - Quarterly,1,129.00,129.00
+149,70100,General Pest - Quarterly,1,129.00,129.00
+150,70101,General Pest - Quarterly,1,129.00,129.00
+151,70102,General Pest - Quarterly,1,129.00,129.00
+152,70103,Initial Service,1,199.00,199.00
+153,70104,General Pest - Quarterly,1,129.00,129.00
+154,70105,General Pest - Quarterly,1,129.00,129.00
+155,70106,General Pest - Quarterly,1,129.00,129.00
+156,70106,Materials,1,45.00,45.00
+157,70106,Trip charge,1,25.00,25.00
+158,70107,Initial Service,1,199.00,199.00
+159,70108,General Pest - Quarterly,1,129.00,129.00
+160,70109,General Pest - Quarterly,1,129.00,129.00
+161,70109,Materials,1,15.00,15.00
+162,70110,Mosquito Treatment,1,79.00,79.00
+163,70111,Bed Bug Treatment,1,450.00,450.00
+164,70111,Materials,1,60.00,60.00
+165,70112,Mosquito Treatment,1,79.00,79.00
+166,70113,Termite Inspection,1,95.00,95.00
+167,70114,Termite Inspection,1,95.00,95.00
+168,70114,Materials,1,35.00,35.00
+169,70115,General Pest - Quarterly,1,129.00,129.00
+170,70116,Termite Inspection,1,95.00,95.00
+171,70117,Termite Inspection,1,95.00,95.00
+172,70118,General Pest - Quarterly,1,129.00,129.00
+173,70119,General Pest - Quarterly,1,129.00,129.00
+174,70119,Trip charge,1,25.00,25.00
+175,70120,General Pest - Quarterly,1,129.00,129.00
+176,70120,Materials,1,60.00,60.00
+177,70121,General Pest - Quarterly,1,129.00,129.00
+178,70122,Termite Inspection,1,95.00,95.00
+179,70123,Bed Bug Treatment,1,450.00,450.00
+180,70124,Mosquito Treatment,1,79.00,79.00
+181,70125,Initial Service,1,199.00,199.00
+182,70126,General Pest - Quarterly,1,129.00,129.00
+183,70127,General Pest - Quarterly,1,129.00,129.00
+184,70127,Materials,1,15.00,15.00
+185,70128,General Pest - Quarterly,1,129.00,129.00
+186,70128,Materials,1,35.00,35.00
+187,70129,Initial Service,1,199.00,199.00
+188,70129,Materials,1,25.00,25.00
+189,70130,General Pest - Quarterly,1,129.00,129.00
+190,70130,Trip charge,1,25.00,25.00
+191,70131,Mosquito Treatment,1,79.00,79.00
+192,70132,General Pest - Quarterly,1,129.00,129.00
+193,70133,Mosquito Treatment,1,79.00,79.00
+194,70133,Trip charge,1,25.00,25.00
+195,70134,Termite Inspection,1,95.00,95.00
+196,70135,Mosquito Treatment,1,79.00,79.00
+197,70136,Mosquito Treatment,1,79.00,79.00
+198,70137,General Pest - Quarterly,1,129.00,129.00
+199,70138,Initial Service,1,199.00,199.00
+200,70139,Termite Inspection,1,95.00,95.00
+201,70140,Initial Service,1,199.00,199.00
+202,70141,General Pest - Quarterly,1,129.00,129.00
+203,70141,Materials,1,25.00,25.00
+204,70142,Termite Inspection,1,95.00,95.00
+205,70143,Mosquito Treatment,1,79.00,79.00
+206,70143,Materials,1,25.00,25.00
+207,70143,Trip charge,1,25.00,25.00
+208,70144,Rodent Exclusion,1,349.00,349.00
+209,70145,Termite Inspection,1,95.00,95.00
+210,70145,Materials,1,15.00,15.00
+211,70146,Termite Inspection,1,95.00,95.00
+212,70146,Materials,1,45.00,45.00
+213,70147,General Pest - Quarterly,1,129.00,129.00
+214,70147,Trip charge,1,25.00,25.00
+215,70148,Termite Inspection,1,95.00,95.00
+216,70148,Materials,1,45.00,45.00
+217,70149,Mosquito Treatment,1,79.00,79.00
+218,70149,Materials,1,15.00,15.00
+219,70150,General Pest - Quarterly,1,129.00,129.00
+220,70151,Initial Service,1,199.00,199.00
+221,70152,General Pest - Quarterly,1,129.00,129.00
+222,70152,Materials,1,35.00,35.00
+223,70153,Rodent Exclusion,1,349.00,349.00
+224,70153,Materials,1,15.00,15.00
+225,70154,General Pest - Quarterly,1,129.00,129.00
+226,70155,Initial Service,1,199.00,199.00
+227,70156,General Pest - Quarterly,1,129.00,129.00
+228,70157,Termite Inspection,1,95.00,95.00
+229,70158,General Pest - Quarterly,1,129.00,129.00
+230,70159,General Pest - Quarterly,1,129.00,129.00
+231,70160,Termite Inspection,1,95.00,95.00
+232,70161,General Pest - Quarterly,1,129.00,129.00
+233,70162,Mosquito Treatment,1,79.00,79.00
+234,70162,Materials,1,60.00,60.00
+235,70163,Bed Bug Treatment,1,450.00,450.00
+236,70163,Materials,1,45.00,45.00
+237,70164,General Pest - Quarterly,1,129.00,129.00
+238,70164,Materials,1,15.00,15.00
+239,70165,General Pest - Quarterly,1,129.00,129.00
+240,70165,Trip charge,1,25.00,25.00
+241,70166,General Pest - Quarterly,1,129.00,129.00
+242,70166,Materials,1,60.00,60.00
+243,70167,General Pest - Quarterly,1,129.00,129.00
+244,70167,Materials,1,35.00,35.00
+245,70168,General Pest - Quarterly,1,129.00,129.00
+246,70169,Termite Inspection,1,95.00,95.00
+247,70170,General Pest - Quarterly,1,129.00,129.00
+248,70171,General Pest - Quarterly,1,129.00,129.00
+249,70171,Materials,1,15.00,15.00
+250,70172,General Pest - Quarterly,1,129.00,129.00
+251,70173,Termite Inspection,1,95.00,95.00
+252,70173,Materials,1,60.00,60.00
+253,70174,Mosquito Treatment,1,79.00,79.00
+254,70175,Rodent Exclusion,1,349.00,349.00
+255,70176,Termite Inspection,1,95.00,95.00
+256,70176,Materials,1,15.00,15.00
+257,70177,Termite Inspection,1,95.00,95.00
+258,70177,Trip charge,1,25.00,25.00
+259,70178,General Pest - Quarterly,1,129.00,129.00
+260,70178,Trip charge,1,25.00,25.00
+261,70179,General Pest - Quarterly,1,129.00,129.00
+262,70179,Materials,1,35.00,35.00
+263,70180,General Pest - Quarterly,1,129.00,129.00
+264,70180,Materials,1,15.00,15.00
+265,70180,Trip charge,1,25.00,25.00
+266,70181,Mosquito Treatment,1,79.00,79.00
+267,70182,Termite Inspection,1,95.00,95.00
+268,70183,General Pest - Quarterly,1,129.00,129.00
+269,70183,Materials,1,15.00,15.00
+270,70183,Trip charge,1,25.00,25.00
+271,70184,Termite Inspection,1,95.00,95.00
+272,70185,General Pest - Quarterly,1,129.00,129.00
+273,70186,General Pest - Quarterly,1,129.00,129.00
+274,70186,Materials,1,35.00,35.00
+275,70187,Rodent Exclusion,1,349.00,349.00
+276,70187,Trip charge,1,25.00,25.00
+277,70188,General Pest - Quarterly,1,129.00,129.00
+278,70189,General Pest - Quarterly,1,129.00,129.00
+279,70189,Materials,1,60.00,60.00
+280,70190,General Pest - Quarterly,1,129.00,129.00
+281,70191,General Pest - Quarterly,1,129.00,129.00
+282,70192,General Pest - Quarterly,1,129.00,129.00
+283,70192,Trip charge,1,25.00,25.00
+284,70193,Rodent Exclusion,1,349.00,349.00
+285,70193,Materials,1,15.00,15.00
+286,70194,General Pest - Quarterly,1,129.00,129.00
+287,70195,Rodent Exclusion,1,349.00,349.00
+288,70196,Termite Inspection,1,95.00,95.00
+289,70197,Initial Service,1,199.00,199.00
+290,70197,Materials,1,15.00,15.00
+291,70198,General Pest - Quarterly,1,129.00,129.00
+292,70198,Materials,1,25.00,25.00
+293,70199,Bed Bug Treatment,1,450.00,450.00
+294,70199,Materials,1,35.00,35.00
+295,70200,Mosquito Treatment,1,79.00,79.00
+296,70201,Termite Inspection,1,95.00,95.00
+297,70201,Materials,1,25.00,25.00
+298,70202,General Pest - Quarterly,1,129.00,129.00
+299,70202,Materials,1,35.00,35.00
+300,70202,Trip charge,1,25.00,25.00
+301,70203,General Pest - Quarterly,1,129.00,129.00
+302,70204,Initial Service,1,199.00,199.00
+303,70204,Trip charge,1,25.00,25.00
+304,70205,General Pest - Quarterly,1,129.00,129.00
+305,70206,General Pest - Quarterly,1,129.00,129.00
+306,70207,General Pest - Quarterly,1,129.00,129.00
+307,70207,Materials,1,35.00,35.00
+308,70207,Trip charge,1,25.00,25.00
+309,70208,Mosquito Treatment,1,79.00,79.00
+310,70208,Trip charge,1,25.00,25.00
+311,70209,General Pest - Quarterly,1,129.00,129.00
+312,70210,Mosquito Treatment,1,79.00,79.00
+313,70210,Materials,1,15.00,15.00
+314,70211,Rodent Exclusion,1,349.00,349.00
+315,70211,Materials,1,15.00,15.00
+316,70212,Bed Bug Treatment,1,450.00,450.00
+317,70212,Trip charge,1,25.00,25.00
+318,70213,General Pest - Quarterly,1,129.00,129.00
+319,70214,General Pest - Quarterly,1,129.00,129.00
+320,70214,Trip charge,1,25.00,25.00
+321,70215,Initial Service,1,199.00,199.00
+322,70215,Materials,1,35.00,35.00
+323,70216,Termite Inspection,1,95.00,95.00
+324,70217,General Pest - Quarterly,1,129.00,129.00
+325,70218,General Pest - Quarterly,1,129.00,129.00
+326,70219,Mosquito Treatment,1,79.00,79.00
+327,70220,General Pest - Quarterly,1,129.00,129.00
+328,70220,Materials,1,60.00,60.00
+329,70221,Termite Inspection,1,95.00,95.00
+330,70222,Initial Service,1,199.00,199.00
+331,70223,Termite Inspection,1,95.00,95.00
+332,70224,Rodent Exclusion,1,349.00,349.00
+333,70225,General Pest - Quarterly,1,129.00,129.00
+334,70225,Materials,1,35.00,35.00
+335,70226,Bed Bug Treatment,1,450.00,450.00
+336,70227,General Pest - Quarterly,1,129.00,129.00
+337,70227,Materials,1,45.00,45.00
+338,70228,Bed Bug Treatment,1,450.00,450.00
+339,70229,Mosquito Treatment,1,79.00,79.00
+340,70229,Materials,1,45.00,45.00
+341,70230,Termite Inspection,1,95.00,95.00
+342,70231,Rodent Exclusion,1,349.00,349.00
+343,70232,General Pest - Quarterly,1,129.00,129.00
+344,70232,Materials,1,45.00,45.00
+345,70233,General Pest - Quarterly,1,129.00,129.00
+346,70233,Materials,1,35.00,35.00
+347,70234,General Pest - Quarterly,1,129.00,129.00
+348,70235,Initial Service,1,199.00,199.00
+349,70236,General Pest - Quarterly,1,129.00,129.00
+350,70237,General Pest - Quarterly,1,129.00,129.00
+351,70238,General Pest - Quarterly,1,129.00,129.00
+352,70239,Bed Bug Treatment,1,450.00,450.00
+353,70239,Trip charge,1,25.00,25.00
+354,70240,Initial Service,1,199.00,199.00
+355,70241,Termite Inspection,1,95.00,95.00
+356,70242,General Pest - Quarterly,1,129.00,129.00
+357,70242,Materials,1,45.00,45.00
+358,70243,Bed Bug Treatment,1,450.00,450.00
+359,70243,Trip charge,1,15.00,15.00
+360,70244,General Pest - Quarterly,1,129.00,129.00
+361,70245,Mosquito Treatment,1,79.00,79.00
+362,70246,Mosquito Treatment,1,79.00,79.00
+363,70247,General Pest - Quarterly,1,129.00,129.00
+364,70248,Bed Bug Treatment,1,450.00,450.00
+365,70248,Materials,1,25.00,25.00
+366,70249,General Pest - Quarterly,1,129.00,129.00
+367,70250,General Pest - Quarterly,1,129.00,129.00
+368,70251,General Pest - Quarterly,1,129.00,129.00
+369,70252,General Pest - Quarterly,1,129.00,129.00
+370,70252,Trip charge,1,25.00,25.00
+371,70253,General Pest - Quarterly,1,129.00,129.00
+372,70254,General Pest - Quarterly,1,129.00,129.00
+373,70255,Initial Service,1,199.00,199.00
+374,70256,Bed Bug Treatment,1,450.00,450.00
+375,70257,Initial Service,1,199.00,199.00
+376,70257,Materials,1,45.00,45.00
+377,70258,General Pest - Quarterly,1,129.00,129.00
+378,70259,General Pest - Quarterly,1,129.00,129.00
+379,70259,Materials,1,35.00,35.00
+380,70260,Rodent Exclusion,1,349.00,349.00
+381,70260,Materials,1,35.00,35.00
+382,70260,Trip charge,1,25.00,25.00
+383,70261,Bed Bug Treatment,1,450.00,450.00
+384,70261,Materials,1,15.00,15.00
+385,70262,General Pest - Quarterly,1,129.00,129.00
+386,70262,Materials,1,15.00,15.00
+387,70263,Mosquito Treatment,1,79.00,79.00
+388,70264,General Pest - Quarterly,1,129.00,129.00
+389,70264,Materials,1,35.00,35.00
+390,70265,Mosquito Treatment,1,79.00,79.00
+391,70265,Materials,1,45.00,45.00
+392,70266,Rodent Exclusion,1,349.00,349.00
+393,70266,Materials,1,35.00,35.00
+394,70267,General Pest - Quarterly,1,129.00,129.00
+395,70268,General Pest - Quarterly,1,129.00,129.00
+396,70269,Mosquito Treatment,1,79.00,79.00
+397,70269,Materials,1,35.00,35.00
+398,70270,General Pest - Quarterly,1,129.00,129.00
+399,70270,Materials,1,60.00,60.00
+400,70271,Rodent Exclusion,1,349.00,349.00
+401,70271,Trip charge,1,25.00,25.00
+402,70272,Termite Inspection,1,95.00,95.00
+403,70272,Materials,1,15.00,15.00
+404,70273,Initial Service,1,199.00,199.00
+405,70273,Materials,1,45.00,45.00
+406,70273,Trip charge,1,25.00,25.00
+407,70274,General Pest - Quarterly,1,129.00,129.00
+408,70274,Materials,1,25.00,25.00
+409,70275,Termite Inspection,1,95.00,95.00
+410,70275,Materials,1,35.00,35.00
+411,70276,Mosquito Treatment,1,79.00,79.00
+412,70277,Mosquito Treatment,1,79.00,79.00
+413,70277,Trip charge,1,25.00,25.00
+414,70278,General Pest - Quarterly,1,129.00,129.00
+415,70279,General Pest - Quarterly,1,129.00,129.00
+416,70279,Materials,1,35.00,35.00
+417,70280,General Pest - Quarterly,1,129.00,129.00
+418,70281,General Pest - Quarterly,1,129.00,129.00
+419,70282,Mosquito Treatment,1,79.00,79.00
+420,70283,General Pest - Quarterly,1,129.00,129.00
+421,70284,Mosquito Treatment,1,79.00,79.00
+422,70284,Materials,1,15.00,15.00
+423,70284,Trip charge,1,25.00,25.00
+424,70285,General Pest - Quarterly,1,129.00,129.00
+425,70286,General Pest - Quarterly,1,129.00,129.00
+426,70287,General Pest - Quarterly,1,129.00,129.00
+427,70288,General Pest - Quarterly,1,129.00,129.00
+428,70288,Materials,1,60.00,60.00
+429,70289,General Pest - Quarterly,1,129.00,129.00
+430,70290,Initial Service,1,199.00,199.00
+431,70290,Materials,1,35.00,35.00
+432,70291,Mosquito Treatment,1,79.00,79.00
+433,70292,Bed Bug Treatment,1,450.00,450.00
+434,70292,Materials,1,35.00,35.00
+435,70293,Initial Service,1,199.00,199.00
+436,70293,Materials,1,25.00,25.00
+437,70294,General Pest - Quarterly,1,129.00,129.00
+438,70294,Materials,1,45.00,45.00
+439,70295,Initial Service,1,199.00,199.00
+440,70295,Materials,1,25.00,25.00
+441,70295,Trip charge,1,25.00,25.00
+442,70296,General Pest - Quarterly,1,129.00,129.00
+443,70297,Rodent Exclusion,1,349.00,349.00
+444,70298,General Pest - Quarterly,1,129.00,129.00
+445,70299,Initial Service,1,199.00,199.00
+446,70299,Materials,1,35.00,35.00
+447,70300,Termite Inspection,1,95.00,95.00
+448,70301,General Pest - Quarterly,1,129.00,129.00
+449,70301,Trip charge,1,25.00,25.00
+450,70302,General Pest - Quarterly,1,129.00,129.00
+451,70303,Initial Service,1,199.00,199.00
+452,70304,General Pest - Quarterly,1,129.00,129.00
+453,70305,General Pest - Quarterly,1,129.00,129.00
+454,70306,Mosquito Treatment,1,79.00,79.00
+455,70307,Termite Inspection,1,95.00,95.00
+456,70308,General Pest - Quarterly,1,129.00,129.00
+457,70309,Mosquito Treatment,1,79.00,79.00
+458,70309,Materials,1,45.00,45.00
+459,70310,Initial Service,1,199.00,199.00
+460,70310,Materials,1,15.00,15.00
+461,70311,Initial Service,1,199.00,199.00
+462,70311,Trip charge,1,25.00,25.00
+463,70312,Termite Inspection,1,95.00,95.00
+464,70313,General Pest - Quarterly,1,129.00,129.00
+465,70314,General Pest - Quarterly,1,129.00,129.00
+466,70314,Materials,1,35.00,35.00
+467,70315,General Pest - Quarterly,1,129.00,129.00
+468,70315,Materials,1,60.00,60.00
+469,70315,Trip charge,1,25.00,25.00
+470,70316,Initial Service,1,199.00,199.00
+471,70317,Mosquito Treatment,1,79.00,79.00
+472,70318,Mosquito Treatment,1,79.00,79.00
+473,70319,General Pest - Quarterly,1,129.00,129.00
+474,70320,General Pest - Quarterly,1,129.00,129.00
+475,70320,Materials,1,25.00,25.00
+476,70321,General Pest - Quarterly,1,129.00,129.00
+477,70322,General Pest - Quarterly,1,129.00,129.00
+478,70322,Materials,1,25.00,25.00
+479,70322,Trip charge,1,25.00,25.00
+480,70323,General Pest - Quarterly,1,129.00,129.00
+481,70324,General Pest - Quarterly,1,129.00,129.00
+482,70325,General Pest - Quarterly,1,129.00,129.00
+483,70326,Bed Bug Treatment,1,450.00,450.00
+484,70326,Materials,1,45.00,45.00
+485,70327,Rodent Exclusion,1,349.00,349.00
+486,70327,Materials,1,25.00,25.00
+487,70328,General Pest - Quarterly,1,129.00,129.00
+488,70329,General Pest - Quarterly,1,129.00,129.00
+489,70329,Materials,1,45.00,45.00
+490,70329,Trip charge,1,25.00,25.00
+491,70330,General Pest - Quarterly,1,129.00,129.00
+492,70331,General Pest - Quarterly,1,129.00,129.00
+493,70332,Termite Inspection,1,95.00,95.00
+494,70332,Materials,1,15.00,15.00
+495,70333,General Pest - Quarterly,1,129.00,129.00
+496,70333,Trip charge,1,25.00,25.00
+497,70334,General Pest - Quarterly,1,129.00,129.00
+498,70335,Mosquito Treatment,1,79.00,79.00
+499,70335,Materials,1,45.00,45.00
+500,70336,General Pest - Quarterly,1,129.00,129.00
+501,70337,General Pest - Quarterly,1,129.00,129.00
+502,70338,Rodent Exclusion,1,349.00,349.00
+503,70338,Trip charge,1,25.00,25.00
+504,70339,General Pest - Quarterly,1,129.00,129.00
+505,70340,General Pest - Quarterly,1,129.00,129.00
+506,70341,Termite Inspection,1,95.00,95.00
+507,70341,Materials,1,45.00,45.00
+508,70341,Trip charge,1,25.00,25.00
+509,70342,Rodent Exclusion,1,349.00,349.00
+510,70342,Materials,1,35.00,35.00
+511,70342,Trip charge,1,25.00,25.00
+512,70343,General Pest - Quarterly,1,129.00,129.00
+513,70344,General Pest - Quarterly,1,129.00,129.00
+514,70345,General Pest - Quarterly,1,129.00,129.00
+515,70346,General Pest - Quarterly,1,129.00,129.00
+516,70346,Materials,1,45.00,45.00
+517,70347,General Pest - Quarterly,1,129.00,129.00
+518,70348,Initial Service,1,199.00,199.00
+519,70349,Rodent Exclusion,1,349.00,349.00
+520,70349,Materials,1,45.00,45.00
+521,70349,Trip charge,1,25.00,25.00
+522,70350,General Pest - Quarterly,1,129.00,129.00
+523,70351,General Pest - Quarterly,1,129.00,129.00
+524,70352,Termite Inspection,1,95.00,95.00
+525,70353,General Pest - Quarterly,1,129.00,129.00
+526,70354,General Pest - Quarterly,1,129.00,129.00
+527,70355,Termite Inspection,1,95.00,95.00
+528,70356,General Pest - Quarterly,1,129.00,129.00
+529,70356,Trip charge,1,25.00,25.00
+530,70357,General Pest - Quarterly,1,129.00,129.00
+531,70358,Termite Inspection,1,95.00,95.00
+532,70359,General Pest - Quarterly,1,129.00,129.00
+533,70360,Mosquito Treatment,1,79.00,79.00
+534,70360,Materials,1,60.00,60.00
+535,70361,Rodent Exclusion,1,349.00,349.00
+536,70362,General Pest - Quarterly,1,129.00,129.00
+537,70363,Termite Inspection,1,95.00,95.00
+538,70364,General Pest - Quarterly,1,129.00,129.00
+539,70364,Materials,1,35.00,35.00
+540,70365,General Pest - Quarterly,1,129.00,129.00
+541,70365,Trip charge,1,25.00,25.00
+542,70366,Mosquito Treatment,1,79.00,79.00
+543,70366,Materials,1,25.00,25.00
+544,70366,Trip charge,1,25.00,25.00
+545,70367,General Pest - Quarterly,1,129.00,129.00
+546,70367,Materials,1,60.00,60.00
+547,70368,General Pest - Quarterly,1,129.00,129.00
+548,70368,Materials,1,15.00,15.00
+549,70369,Mosquito Treatment,1,79.00,79.00
+550,70369,Materials,1,45.00,45.00
+551,70370,General Pest - Quarterly,1,129.00,129.00
+552,70371,General Pest - Quarterly,1,129.00,129.00
+553,70372,Initial Service,1,199.00,199.00
+554,70373,Termite Inspection,1,95.00,95.00
+555,70374,General Pest - Quarterly,1,129.00,129.00
+556,70375,General Pest - Quarterly,1,129.00,129.00
+557,70376,General Pest - Quarterly,1,129.00,129.00
+558,70377,General Pest - Quarterly,1,129.00,129.00
+559,70378,Initial Service,1,199.00,199.00
+560,70378,Materials,1,15.00,15.00
+561,70379,General Pest - Quarterly,1,129.00,129.00
+562,70379,Materials,1,35.00,35.00
+563,70380,Mosquito Treatment,1,79.00,79.00
+564,70380,Materials,1,45.00,45.00
+565,70381,Rodent Exclusion,1,349.00,349.00
+566,70381,Materials,1,60.00,60.00
+567,70382,General Pest - Quarterly,1,129.00,129.00
+568,70382,Materials,1,15.00,15.00
+569,70383,Bed Bug Treatment,1,450.00,450.00
+570,70383,Materials,1,35.00,35.00
+571,70384,Initial Service,1,199.00,199.00
+572,70384,Materials,1,45.00,45.00
+573,70385,Termite Inspection,1,95.00,95.00
+574,70386,General Pest - Quarterly,1,129.00,129.00
+575,70387,General Pest - Quarterly,1,129.00,129.00
+576,70387,Trip charge,1,25.00,25.00
+577,70388,General Pest - Quarterly,1,129.00,129.00
+578,70388,Materials,1,35.00,35.00
+579,70389,General Pest - Quarterly,1,129.00,129.00
+580,70389,Trip charge,1,25.00,25.00
+581,70390,General Pest - Quarterly,1,129.00,129.00
+582,70390,Materials,1,25.00,25.00
+583,70391,General Pest - Quarterly,1,129.00,129.00
+584,70391,Materials,1,45.00,45.00
+585,70391,Trip charge,1,25.00,25.00
+586,70392,Initial Service,1,199.00,199.00
+587,70393,General Pest - Quarterly,1,129.00,129.00
+588,70393,Trip charge,1,25.00,25.00
+589,70394,General Pest - Quarterly,1,129.00,129.00
+590,70394,Trip charge,1,25.00,25.00
+591,70395,General Pest - Quarterly,1,129.00,129.00
+592,70396,Initial Service,1,199.00,199.00
+593,70397,General Pest - Quarterly,1,129.00,129.00
+594,70397,Materials,1,60.00,60.00
+595,70398,Mosquito Treatment,1,79.00,79.00
+596,70399,General Pest - Quarterly,1,129.00,129.00
+597,70400,General Pest - Quarterly,1,129.00,129.00
+598,70401,General Pest - Quarterly,1,129.00,129.00
+599,70402,Bed Bug Treatment,1,450.00,450.00
+600,70402,Trip charge,1,25.00,25.00
+601,70403,Termite Inspection,1,95.00,95.00
+602,70403,Trip charge,1,25.00,25.00
+603,70404,General Pest - Quarterly,1,129.00,129.00
+604,70405,General Pest - Quarterly,1,129.00,129.00
+605,70405,Trip charge,1,25.00,25.00
+606,70406,Initial Service,1,199.00,199.00
+607,70406,Trip charge,1,25.00,25.00
+608,70407,Termite Inspection,1,95.00,95.00
+609,70408,Rodent Exclusion,1,349.00,349.00
+610,70409,General Pest - Quarterly,1,129.00,129.00
+611,70410,General Pest - Quarterly,1,129.00,129.00
+612,70411,Termite Inspection,1,95.00,95.00
+613,70412,General Pest - Quarterly,1,129.00,129.00
+614,70413,Bed Bug Treatment,1,450.00,450.00
+615,70414,Mosquito Treatment,1,79.00,79.00
+616,70414,Materials,1,60.00,60.00
+617,70415,Mosquito Treatment,1,79.00,79.00
+618,70416,Initial Service,1,199.00,199.00
+619,70417,Mosquito Treatment,1,79.00,79.00
+620,70418,General Pest - Quarterly,1,129.00,129.00
+621,70418,Materials,1,15.00,15.00
+622,70419,Bed Bug Treatment,1,450.00,450.00
+623,70419,Materials,1,60.00,60.00
+624,70419,Trip charge,1,25.00,25.00
+625,70420,General Pest - Quarterly,1,129.00,129.00
+626,70421,General Pest - Quarterly,1,129.00,129.00
+627,70422,Mosquito Treatment,1,79.00,79.00
+628,70423,Mosquito Treatment,1,79.00,79.00
+629,70423,Materials,1,60.00,60.00
+630,70424,General Pest - Quarterly,1,129.00,129.00
+631,70425,Rodent Exclusion,1,349.00,349.00
+632,70426,General Pest - Quarterly,1,129.00,129.00
+633,70426,Materials,1,45.00,45.00
+634,70427,Bed Bug Treatment,1,450.00,450.00
+635,70428,Mosquito Treatment,1,79.00,79.00
+636,70428,Materials,1,15.00,15.00
+637,70429,Bed Bug Treatment,1,450.00,450.00
+638,70429,Materials,1,60.00,60.00
+639,70429,Trip charge,1,25.00,25.00
+640,70430,Mosquito Treatment,1,79.00,79.00
+641,70431,Mosquito Treatment,1,79.00,79.00
+642,70432,Termite Inspection,1,95.00,95.00
+643,70433,Mosquito Treatment,1,79.00,79.00
+644,70434,General Pest - Quarterly,1,129.00,129.00
+645,70435,Termite Inspection,1,95.00,95.00
+646,70436,Initial Service,1,199.00,199.00
+647,70436,Trip charge,1,25.00,25.00
+648,70437,General Pest - Quarterly,1,129.00,129.00
+649,70438,General Pest - Quarterly,1,129.00,129.00
+650,70439,General Pest - Quarterly,1,129.00,129.00
+651,70440,Rodent Exclusion,1,349.00,349.00
+652,70440,Trip charge,1,25.00,25.00
+653,70441,General Pest - Quarterly,1,129.00,129.00
+654,70442,Rodent Exclusion,1,349.00,349.00
+655,70443,Termite Inspection,1,95.00,95.00
+656,70444,General Pest - Quarterly,1,129.00,129.00
+657,70444,Materials,1,60.00,60.00
+658,70445,General Pest - Quarterly,1,129.00,129.00
+659,70446,General Pest - Quarterly,1,129.00,129.00
+660,70447,Bed Bug Treatment,1,450.00,450.00
+661,70448,General Pest - Quarterly,1,129.00,129.00
+662,70449,Termite Inspection,1,95.00,95.00
+663,70450,Mosquito Treatment,1,79.00,79.00
+664,70450,Materials,1,60.00,60.00
+665,70451,Initial Service,1,199.00,199.00
+666,70452,Mosquito Treatment,1,79.00,79.00
+667,70452,Materials,1,60.00,60.00
+668,70453,General Pest - Quarterly,1,129.00,129.00
+669,70454,General Pest - Quarterly,1,129.00,129.00
+670,70454,Materials,1,60.00,60.00
+671,70455,Termite Inspection,1,95.00,95.00
+672,70456,Mosquito Treatment,1,79.00,79.00
+673,70457,General Pest - Quarterly,1,129.00,129.00
+674,70458,General Pest - Quarterly,1,129.00,129.00
+675,70458,Trip charge,1,25.00,25.00
+676,70459,Mosquito Treatment,1,79.00,79.00
+677,70460,General Pest - Quarterly,1,129.00,129.00
+678,70460,Materials,1,25.00,25.00
+679,70460,Trip charge,1,25.00,25.00
+680,70461,General Pest - Quarterly,1,129.00,129.00
+681,70461,Materials,1,45.00,45.00
+682,70461,Trip charge,1,25.00,25.00
+683,70462,Initial Service,1,199.00,199.00
+684,70463,Termite Inspection,1,95.00,95.00
+685,70463,Trip charge,1,25.00,25.00
+686,70464,General Pest - Quarterly,1,129.00,129.00
+687,70465,Initial Service,1,199.00,199.00
+688,70466,General Pest - Quarterly,1,129.00,129.00
+689,70467,General Pest - Quarterly,1,129.00,129.00
+690,70468,Initial Service,1,199.00,199.00
+691,70468,Materials,1,25.00,25.00
+692,70468,Trip charge,1,25.00,25.00
+693,70469,Mosquito Treatment,1,79.00,79.00
+694,70469,Trip charge,1,25.00,25.00
+695,70470,Bed Bug Treatment,1,450.00,450.00
+696,70470,Trip charge,1,25.00,25.00
+697,70471,Mosquito Treatment,1,79.00,79.00
+698,70472,General Pest - Quarterly,1,129.00,129.00
+699,70472,Trip charge,1,25.00,25.00
+700,70473,Mosquito Treatment,1,79.00,79.00
+701,70474,Termite Inspection,1,95.00,95.00
+702,70474,Materials,1,15.00,15.00
+703,70475,General Pest - Quarterly,1,129.00,129.00
+704,70475,Materials,1,35.00,35.00
+705,70476,Termite Inspection,1,95.00,95.00
+706,70477,General Pest - Quarterly,1,129.00,129.00
+707,70477,Materials,1,25.00,25.00
+708,70478,General Pest - Quarterly,1,129.00,129.00
+709,70479,General Pest - Quarterly,1,129.00,129.00
+710,70480,Mosquito Treatment,1,79.00,79.00
+711,70480,Trip charge,1,25.00,25.00
+712,70481,Termite Inspection,1,95.00,95.00
+713,70482,Termite Inspection,1,95.00,95.00
+714,70483,Initial Service,1,199.00,199.00
+715,70484,Mosquito Treatment,1,79.00,79.00
+716,70485,General Pest - Quarterly,1,129.00,129.00
+717,70485,Materials,1,60.00,60.00
+718,70486,General Pest - Quarterly,1,129.00,129.00
+719,70487,General Pest - Quarterly,1,129.00,129.00
+720,70487,Materials,1,60.00,60.00
+721,70488,Termite Inspection,1,95.00,95.00
+722,70489,General Pest - Quarterly,1,129.00,129.00
+723,70489,Materials,1,15.00,15.00
+724,70490,General Pest - Quarterly,1,129.00,129.00
+725,70491,Mosquito Treatment,1,79.00,79.00
+726,70491,Materials,1,25.00,25.00
+727,70491,Trip charge,1,25.00,25.00
+728,70492,Initial Service,1,199.00,199.00
+729,70492,Materials,1,25.00,25.00
+730,70493,Termite Inspection,1,95.00,95.00
+731,70494,General Pest - Quarterly,1,129.00,129.00
+732,70494,Materials,1,15.00,15.00
+733,70495,General Pest - Quarterly,1,129.00,129.00
+734,70495,Materials,1,45.00,45.00
+735,70496,Termite Inspection,1,95.00,95.00
+736,70497,Termite Inspection,1,95.00,95.00
+737,70498,General Pest - Quarterly,1,129.00,129.00
+738,70499,Initial Service,1,199.00,199.00
+739,70500,General Pest - Quarterly,1,129.00,129.00
+740,70501,Rodent Exclusion,1,349.00,349.00
+741,70502,Termite Inspection,1,95.00,95.00
+742,70503,General Pest - Quarterly,1,129.00,129.00
+743,70503,Materials,1,60.00,60.00
+744,70504,General Pest - Quarterly,1,129.00,129.00
+745,70504,Materials,1,15.00,15.00
+746,70505,General Pest - Quarterly,1,129.00,129.00
+747,70506,Termite Inspection,1,95.00,95.00
+748,70507,Initial Service,1,199.00,199.00
+749,70508,General Pest - Quarterly,1,129.00,129.00
+750,70509,General Pest - Quarterly,1,129.00,129.00
+751,70510,General Pest - Quarterly,1,129.00,129.00
+752,70510,Materials,1,15.00,15.00
+753,70510,Trip charge,1,25.00,25.00
+754,70511,Initial Service,1,199.00,199.00
+755,70511,Materials,1,45.00,45.00
+756,70512,General Pest - Quarterly,1,129.00,129.00
+757,70512,Trip charge,1,25.00,25.00
+758,70513,Rodent Exclusion,1,349.00,349.00
+759,70514,Mosquito Treatment,1,79.00,79.00
+760,70514,Materials,1,45.00,45.00
+761,70515,General Pest - Quarterly,1,129.00,129.00
+762,70515,Trip charge,1,25.00,25.00
+763,70516,General Pest - Quarterly,1,129.00,129.00
+764,70517,General Pest - Quarterly,1,129.00,129.00
+765,70518,General Pest - Quarterly,1,129.00,129.00
+766,70519,Initial Service,1,199.00,199.00
+767,70519,Trip charge,1,25.00,25.00
+768,70520,General Pest - Quarterly,1,129.00,129.00
+769,70521,General Pest - Quarterly,1,129.00,129.00
+770,70522,General Pest - Quarterly,1,129.00,129.00
+771,70522,Trip charge,1,25.00,25.00
+772,70523,General Pest - Quarterly,1,129.00,129.00
+773,70524,Termite Inspection,1,95.00,95.00
+774,70525,General Pest - Quarterly,1,129.00,129.00
+775,70526,Initial Service,1,199.00,199.00
+776,70527,General Pest - Quarterly,1,129.00,129.00
+777,70528,General Pest - Quarterly,1,129.00,129.00
+778,70528,Materials,1,25.00,25.00
+779,70529,General Pest - Quarterly,1,129.00,129.00
+780,70529,Materials,1,25.00,25.00
+781,70530,Initial Service,1,199.00,199.00
+782,70530,Materials,1,60.00,60.00
+783,70531,General Pest - Quarterly,1,129.00,129.00
+784,70532,Initial Service,1,199.00,199.00
+785,70533,Termite Inspection,1,95.00,95.00
+786,70534,Termite Inspection,1,95.00,95.00
+787,70535,Mosquito Treatment,1,79.00,79.00
+788,70536,Termite Inspection,1,95.00,95.00
+789,70537,General Pest - Quarterly,1,129.00,129.00
+790,70538,General Pest - Quarterly,1,129.00,129.00
+791,70538,Materials,1,60.00,60.00
+792,70539,General Pest - Quarterly,1,129.00,129.00
+793,70539,Materials,1,35.00,35.00
+794,70540,Rodent Exclusion,1,349.00,349.00
+795,70541,General Pest - Quarterly,1,129.00,129.00
+796,70542,General Pest - Quarterly,1,129.00,129.00
+797,70543,Initial Service,1,199.00,199.00
+798,70543,Materials,1,25.00,25.00
+799,70544,General Pest - Quarterly,1,129.00,129.00
+800,70545,Termite Inspection,1,95.00,95.00
+801,70545,Materials,1,35.00,35.00
+802,70546,Mosquito Treatment,1,79.00,79.00
+803,70546,Materials,1,15.00,15.00
+804,70547,General Pest - Quarterly,1,129.00,129.00
+805,70547,Materials,1,45.00,45.00
+806,70547,Trip charge,1,25.00,25.00
+807,70548,General Pest - Quarterly,1,129.00,129.00
+808,70549,Initial Service,1,199.00,199.00
+809,70550,General Pest - Quarterly,1,129.00,129.00
+810,70550,Trip charge,1,25.00,25.00
+811,70551,General Pest - Quarterly,1,129.00,129.00
+812,70552,Mosquito Treatment,1,79.00,79.00
+813,70552,Materials,1,25.00,25.00
+814,70553,General Pest - Quarterly,1,129.00,129.00
+815,70554,Termite Inspection,1,95.00,95.00
+816,70554,Materials,1,25.00,25.00
+817,70555,General Pest - Quarterly,1,129.00,129.00
+818,70555,Materials,1,45.00,45.00
+819,70556,General Pest - Quarterly,1,129.00,129.00
+820,70556,Materials,1,35.00,35.00
+821,70557,Initial Service,1,199.00,199.00
+822,70558,General Pest - Quarterly,1,129.00,129.00
+823,70559,Mosquito Treatment,1,79.00,79.00
+824,70560,Bed Bug Treatment,1,450.00,450.00
+825,70561,Termite Inspection,1,95.00,95.00
+826,70562,General Pest - Quarterly,1,129.00,129.00
+827,70562,Materials,1,60.00,60.00
+828,70563,Initial Service,1,199.00,199.00
+829,70564,General Pest - Quarterly,1,129.00,129.00
+830,70564,Materials,1,25.00,25.00
+831,70565,Initial Service,1,199.00,199.00
+832,70566,General Pest - Quarterly,1,129.00,129.00
+833,70567,Rodent Exclusion,1,349.00,349.00
+834,70568,General Pest - Quarterly,1,129.00,129.00
+835,70568,Materials,1,25.00,25.00
+836,70569,General Pest - Quarterly,1,129.00,129.00
+837,70569,Trip charge,1,25.00,25.00
+838,70570,Initial Service,1,199.00,199.00
+839,70571,General Pest - Quarterly,1,129.00,129.00
+840,70572,Mosquito Treatment,1,79.00,79.00
+841,70573,Initial Service,1,199.00,199.00
+842,70574,Rodent Exclusion,1,349.00,349.00
+843,70574,Materials,1,45.00,45.00
+844,70574,Trip charge,1,25.00,25.00
+845,70575,General Pest - Quarterly,1,129.00,129.00
+846,70576,General Pest - Quarterly,1,129.00,129.00
+847,70577,Mosquito Treatment,1,79.00,79.00
+848,70577,Trip charge,1,25.00,25.00
+849,70578,Termite Inspection,1,95.00,95.00
+850,70578,Materials,1,25.00,25.00
+851,70579,Bed Bug Treatment,1,450.00,450.00
+852,70580,Mosquito Treatment,1,79.00,79.00
+853,70580,Trip charge,1,25.00,25.00
+854,70581,Rodent Exclusion,1,349.00,349.00
+855,70582,Mosquito Treatment,1,79.00,79.00
+856,70583,Initial Service,1,199.00,199.00
+857,70584,General Pest - Quarterly,1,129.00,129.00
+858,70585,Mosquito Treatment,1,79.00,79.00
+859,70586,General Pest - Quarterly,1,129.00,129.00
+860,70586,Materials,1,15.00,15.00
+861,70587,Rodent Exclusion,1,349.00,349.00
+862,70587,Materials,1,45.00,45.00
+863,70588,General Pest - Quarterly,1,129.00,129.00
+864,70589,Initial Service,1,199.00,199.00
+865,70590,General Pest - Quarterly,1,129.00,129.00
+866,70591,Mosquito Treatment,1,79.00,79.00
+867,70592,Rodent Exclusion,1,349.00,349.00
+868,70593,Rodent Exclusion,1,349.00,349.00
+869,70594,General Pest - Quarterly,1,129.00,129.00
+870,70595,General Pest - Quarterly,1,129.00,129.00
+871,70596,General Pest - Quarterly,1,129.00,129.00
+872,70597,Termite Inspection,1,95.00,95.00
+873,70598,General Pest - Quarterly,1,129.00,129.00
+874,70598,Materials,1,25.00,25.00
+875,70599,General Pest - Quarterly,1,129.00,129.00
+876,70599,Trip charge,1,25.00,25.00
+877,70600,General Pest - Quarterly,1,129.00,129.00
+878,70600,Trip charge,1,25.00,25.00
+879,70601,Termite Inspection,1,95.00,95.00
+880,70601,Materials,1,60.00,60.00
+881,70602,Bed Bug Treatment,1,450.00,450.00
+882,70603,General Pest - Quarterly,1,129.00,129.00
+883,70603,Materials,1,35.00,35.00
+884,70603,Trip charge,1,25.00,25.00
+885,70604,Mosquito Treatment,1,79.00,79.00
+886,70605,General Pest - Quarterly,1,129.00,129.00
+887,70606,Termite Inspection,1,95.00,95.00
+888,70606,Materials,1,35.00,35.00
+889,70607,Initial Service,1,199.00,199.00
+890,70607,Materials,1,15.00,15.00
+891,70608,Rodent Exclusion,1,349.00,349.00
+892,70609,General Pest - Quarterly,1,129.00,129.00
+893,70610,Rodent Exclusion,1,349.00,349.00
+894,70611,General Pest - Quarterly,1,129.00,129.00
+895,70612,Mosquito Treatment,1,79.00,79.00
+896,70613,Termite Inspection,1,95.00,95.00
+897,70613,Materials,1,15.00,15.00
+898,70614,General Pest - Quarterly,1,129.00,129.00
+899,70614,Trip charge,1,25.00,25.00
+900,70615,General Pest - Quarterly,1,129.00,129.00
+901,70615,Materials,1,15.00,15.00
+902,70616,Mosquito Treatment,1,79.00,79.00
+903,70617,General Pest - Quarterly,1,129.00,129.00
+904,70618,General Pest - Quarterly,1,129.00,129.00
+905,70619,Bed Bug Treatment,1,450.00,450.00
+906,70620,General Pest - Quarterly,1,129.00,129.00
+907,70620,Materials,1,15.00,15.00
+908,70621,Termite Inspection,1,95.00,95.00
+909,70621,Materials,1,45.00,45.00
+910,70622,Termite Inspection,1,95.00,95.00
+911,70623,Initial Service,1,199.00,199.00
+912,70623,Trip charge,1,25.00,25.00
+913,70624,Initial Service,1,199.00,199.00
+914,70625,General Pest - Quarterly,1,129.00,129.00
+915,70625,Materials,1,35.00,35.00
+916,70626,General Pest - Quarterly,1,129.00,129.00
+917,70627,Initial Service,1,199.00,199.00
+918,70627,Trip charge,1,25.00,25.00
+919,70628,General Pest - Quarterly,1,129.00,129.00
+920,70628,Trip charge,1,25.00,25.00
+921,70629,Initial Service,1,199.00,199.00
+922,70630,Mosquito Treatment,1,79.00,79.00
+923,70631,Bed Bug Treatment,1,450.00,450.00
+924,70632,Initial Service,1,199.00,199.00
+925,70632,Materials,1,45.00,45.00
+926,70633,Initial Service,1,199.00,199.00
+927,70634,General Pest - Quarterly,1,129.00,129.00
+928,70635,General Pest - Quarterly,1,129.00,129.00
+929,70635,Materials,1,45.00,45.00
+930,70636,General Pest - Quarterly,1,129.00,129.00
+931,70637,General Pest - Quarterly,1,129.00,129.00
+932,70638,General Pest - Quarterly,1,129.00,129.00
+933,70638,Materials,1,60.00,60.00
+934,70639,General Pest - Quarterly,1,129.00,129.00
+935,70639,Materials,1,60.00,60.00
+936,70640,General Pest - Quarterly,1,129.00,129.00
+937,70641,General Pest - Quarterly,1,129.00,129.00
+938,70642,Rodent Exclusion,1,349.00,349.00
+939,70642,Trip charge,1,25.00,25.00
+940,70643,Mosquito Treatment,1,79.00,79.00
+941,70644,General Pest - Quarterly,1,129.00,129.00
+942,70645,Bed Bug Treatment,1,450.00,450.00
+943,70646,General Pest - Quarterly,1,129.00,129.00
+944,70646,Materials,1,35.00,35.00
+945,70647,General Pest - Quarterly,1,129.00,129.00
+946,70648,Termite Inspection,1,95.00,95.00
+947,70649,Termite Inspection,1,95.00,95.00
+948,70650,General Pest - Quarterly,1,129.00,129.00
+949,70651,General Pest - Quarterly,1,129.00,129.00
+950,70651,Materials,1,45.00,45.00
+951,70652,Termite Inspection,1,95.00,95.00
+952,70652,Trip charge,1,25.00,25.00
+953,70653,Mosquito Treatment,1,79.00,79.00
+954,70653,Trip charge,1,15.00,15.00
+955,70654,General Pest - Quarterly,1,129.00,129.00
+956,70654,Materials,1,25.00,25.00
+957,70655,General Pest - Quarterly,1,129.00,129.00
+958,70655,Materials,1,45.00,45.00
+959,70656,Initial Service,1,199.00,199.00
+960,70657,General Pest - Quarterly,1,129.00,129.00
+961,70658,Termite Inspection,1,95.00,95.00
+962,70659,Mosquito Treatment,1,79.00,79.00
+963,70659,Materials,1,25.00,25.00
+964,70660,Termite Inspection,1,95.00,95.00
+965,70661,General Pest - Quarterly,1,129.00,129.00
+966,70662,General Pest - Quarterly,1,129.00,129.00
+967,70662,Materials,1,15.00,15.00
+968,70663,General Pest - Quarterly,1,129.00,129.00
+969,70664,General Pest - Quarterly,1,129.00,129.00
+970,70665,Initial Service,1,199.00,199.00
+971,70665,Trip charge,1,25.00,25.00
+972,70666,General Pest - Quarterly,1,129.00,129.00
+973,70666,Materials,1,15.00,15.00
+974,70667,Initial Service,1,199.00,199.00
+975,70668,Initial Service,1,199.00,199.00
+976,70668,Trip charge,1,25.00,25.00
+977,70669,Mosquito Treatment,1,79.00,79.00
+978,70670,Mosquito Treatment,1,79.00,79.00
+979,70671,General Pest - Quarterly,1,129.00,129.00
+980,70671,Materials,1,25.00,25.00
+981,70672,Bed Bug Treatment,1,450.00,450.00
+982,70673,General Pest - Quarterly,1,129.00,129.00
+983,70674,Rodent Exclusion,1,349.00,349.00
+984,70674,Materials,1,45.00,45.00
+985,70674,Trip charge,1,25.00,25.00
+986,70675,Mosquito Treatment,1,79.00,79.00
+987,70676,Termite Inspection,1,95.00,95.00
+988,70676,Materials,1,45.00,45.00
+989,70677,General Pest - Quarterly,1,129.00,129.00
+990,70678,General Pest - Quarterly,1,129.00,129.00
+991,70679,General Pest - Quarterly,1,129.00,129.00
+992,70680,Termite Inspection,1,95.00,95.00
+993,70681,Termite Inspection,1,95.00,95.00
+994,70682,Termite Inspection,1,95.00,95.00
+995,70682,Trip charge,1,25.00,25.00
+996,70683,General Pest - Quarterly,1,129.00,129.00
+997,70684,General Pest - Quarterly,1,129.00,129.00
+998,70685,Initial Service,1,199.00,199.00
+999,70686,General Pest - Quarterly,1,129.00,129.00
+1000,70686,Materials,1,35.00,35.00
+1001,70687,Termite Inspection,1,95.00,95.00
+1002,70687,Materials,1,60.00,60.00
+1003,70688,Mosquito Treatment,1,79.00,79.00
+1004,70689,General Pest - Quarterly,1,129.00,129.00
+1005,70690,General Pest - Quarterly,1,129.00,129.00
+1006,70690,Materials,1,60.00,60.00
+1007,70691,Mosquito Treatment,1,79.00,79.00
+1008,70691,Trip charge,1,25.00,25.00
+1009,70692,Termite Inspection,1,95.00,95.00
+1010,70692,Trip charge,1,25.00,25.00
+1011,70693,General Pest - Quarterly,1,129.00,129.00
+1012,70693,Trip charge,1,25.00,25.00
+1013,70694,General Pest - Quarterly,1,129.00,129.00
+1014,70694,Materials,1,25.00,25.00
+1015,70695,Mosquito Treatment,1,79.00,79.00
+1016,70695,Trip charge,1,25.00,25.00
+1017,70696,General Pest - Quarterly,1,129.00,129.00
+1018,70697,General Pest - Quarterly,1,129.00,129.00
+1019,70697,Trip charge,1,25.00,25.00
+1020,70698,Mosquito Treatment,1,79.00,79.00
+1021,70698,Materials,1,15.00,15.00
+1022,70699,Rodent Exclusion,1,349.00,349.00
+1023,70699,Trip charge,1,25.00,25.00
+1024,70700,Initial Service,1,199.00,199.00
+1025,70700,Trip charge,1,25.00,25.00
+1026,70701,General Pest - Quarterly,1,129.00,129.00
+1027,70702,General Pest - Quarterly,1,129.00,129.00
+1028,70703,General Pest - Quarterly,1,129.00,129.00
+1029,70704,Initial Service,1,199.00,199.00
+1030,70704,Trip charge,1,25.00,25.00
+1031,70705,General Pest - Quarterly,1,129.00,129.00
+1032,70706,Termite Inspection,1,95.00,95.00
+1033,70707,General Pest - Quarterly,1,129.00,129.00
+1034,70708,General Pest - Quarterly,1,129.00,129.00
+1035,70709,General Pest - Quarterly,1,129.00,129.00
+1036,70709,Materials,1,45.00,45.00
+1037,70710,Rodent Exclusion,1,349.00,349.00
+1038,70710,Trip charge,1,25.00,25.00
+1039,70711,Bed Bug Treatment,1,450.00,450.00
+1040,70711,Materials,1,25.00,25.00
+1041,70711,Trip charge,1,25.00,25.00
+1042,70712,Termite Inspection,1,95.00,95.00
+1043,70712,Trip charge,1,25.00,25.00
+1044,70713,Bed Bug Treatment,1,450.00,450.00
+1045,70713,Trip charge,1,25.00,25.00
+1046,70714,General Pest - Quarterly,1,129.00,129.00
+1047,70715,General Pest - Quarterly,1,129.00,129.00
+1048,70716,Initial Service,1,199.00,199.00
+1049,70717,Termite Inspection,1,95.00,95.00
+1050,70717,Materials,1,45.00,45.00
+1051,70718,Rodent Exclusion,1,349.00,349.00
+1052,70719,General Pest - Quarterly,1,129.00,129.00
+1053,70720,General Pest - Quarterly,1,129.00,129.00
+1054,70720,Materials,1,60.00,60.00
+1055,70721,General Pest - Quarterly,1,129.00,129.00
+1056,70722,General Pest - Quarterly,1,129.00,129.00
+1057,70723,General Pest - Quarterly,1,129.00,129.00
+1058,70724,General Pest - Quarterly,1,129.00,129.00
+1059,70725,Rodent Exclusion,1,349.00,349.00
+1060,70725,Materials,1,15.00,15.00
+1061,70726,Termite Inspection,1,95.00,95.00
+1062,70726,Materials,1,25.00,25.00
+1063,70726,Trip charge,1,25.00,25.00
+1064,70727,Initial Service,1,199.00,199.00
+1065,70728,General Pest - Quarterly,1,129.00,129.00
+1066,70729,General Pest - Quarterly,1,129.00,129.00
+1067,70730,General Pest - Quarterly,1,129.00,129.00
+1068,70731,General Pest - Quarterly,1,129.00,129.00
+1069,70732,Termite Inspection,1,95.00,95.00
+1070,70732,Materials,1,25.00,25.00
+1071,70733,Rodent Exclusion,1,349.00,349.00
+1072,70734,General Pest - Quarterly,1,129.00,129.00
+1073,70735,General Pest - Quarterly,1,129.00,129.00
+1074,70735,Materials,1,25.00,25.00
+1075,70736,Rodent Exclusion,1,349.00,349.00
+1076,70736,Trip charge,1,25.00,25.00
+1077,70737,General Pest - Quarterly,1,129.00,129.00
+1078,70738,Rodent Exclusion,1,349.00,349.00
+1079,70738,Materials,1,45.00,45.00
+1080,70739,Bed Bug Treatment,1,450.00,450.00
+1081,70739,Materials,1,15.00,15.00
+1082,70740,Initial Service,1,199.00,199.00
+1083,70741,Termite Inspection,1,95.00,95.00
+1084,70742,General Pest - Quarterly,1,129.00,129.00
+1085,70742,Materials,1,35.00,35.00
+1086,70743,General Pest - Quarterly,1,129.00,129.00
+1087,70744,General Pest - Quarterly,1,129.00,129.00
+1088,70745,Rodent Exclusion,1,349.00,349.00
+1089,70746,General Pest - Quarterly,1,129.00,129.00
+1090,70747,General Pest - Quarterly,1,129.00,129.00
+1091,70747,Materials,1,25.00,25.00
+1092,70748,General Pest - Quarterly,1,129.00,129.00
+1093,70748,Trip charge,1,25.00,25.00
+1094,70749,Initial Service,1,199.00,199.00
+1095,70750,General Pest - Quarterly,1,129.00,129.00
+1096,70751,General Pest - Quarterly,1,129.00,129.00
+1097,70752,General Pest - Quarterly,1,129.00,129.00
+1098,70753,General Pest - Quarterly,1,129.00,129.00
+1099,70753,Materials,1,35.00,35.00
+1100,70753,Trip charge,1,25.00,25.00
+1101,70754,Rodent Exclusion,1,349.00,349.00
+1102,70754,Materials,1,50.00,50.00
+1103,70755,General Pest - Quarterly,1,129.00,129.00
+1104,70756,Mosquito Treatment,1,79.00,79.00
+1105,70756,Trip charge,1,25.00,25.00
+1106,70757,Termite Inspection,1,95.00,95.00
+1107,70758,General Pest - Quarterly,1,129.00,129.00
+1108,70758,Materials,1,45.00,45.00
+1109,70759,Termite Inspection,1,95.00,95.00
+1110,70759,Materials,1,35.00,35.00
+1111,70760,Bed Bug Treatment,1,450.00,450.00
+1112,70760,Materials,1,60.00,60.00
+1113,70761,Initial Service,1,199.00,199.00
+1114,70762,General Pest - Quarterly,1,129.00,129.00
+1115,70763,General Pest - Quarterly,1,129.00,129.00
+1116,70764,General Pest - Quarterly,1,129.00,129.00
+1117,70765,General Pest - Quarterly,1,129.00,129.00
+1118,70766,General Pest - Quarterly,1,129.00,129.00
+1119,70767,General Pest - Quarterly,1,129.00,129.00
+1120,70767,Trip charge,1,25.00,25.00
+1121,70768,Initial Service,1,199.00,199.00
+1122,70768,Materials,1,15.00,15.00
+1123,70769,General Pest - Quarterly,1,129.00,129.00
+1124,70769,Materials,1,35.00,35.00
+1125,70770,Termite Inspection,1,95.00,95.00
+1126,70771,Bed Bug Treatment,1,450.00,450.00
+1127,70772,Rodent Exclusion,1,349.00,349.00
+1128,70773,Initial Service,1,199.00,199.00
+1129,70774,General Pest - Quarterly,1,129.00,129.00
+1130,70775,Mosquito Treatment,1,79.00,79.00
+1131,70776,General Pest - Quarterly,1,129.00,129.00
+1132,70776,Materials,1,60.00,60.00
+1133,70777,General Pest - Quarterly,1,129.00,129.00
+1134,70778,General Pest - Quarterly,1,129.00,129.00
+1135,70778,Materials,1,15.00,15.00
+1136,70779,General Pest - Quarterly,1,129.00,129.00
+1137,70780,Initial Service,1,199.00,199.00
+1138,70781,Mosquito Treatment,1,79.00,79.00
+1139,70782,General Pest - Quarterly,1,129.00,129.00
+1140,70783,Termite Inspection,1,95.00,95.00
+1141,70783,Materials,1,15.00,15.00
+1142,70783,Trip charge,1,25.00,25.00
+1143,70784,Mosquito Treatment,1,79.00,79.00
+1144,70785,General Pest - Quarterly,1,129.00,129.00
+1145,70785,Trip charge,1,25.00,25.00
+1146,70786,General Pest - Quarterly,1,129.00,129.00
+1147,70787,Rodent Exclusion,1,349.00,349.00
+1148,70788,General Pest - Quarterly,1,129.00,129.00
+1149,70789,General Pest - Quarterly,1,129.00,129.00
+1150,70790,General Pest - Quarterly,1,129.00,129.00
+1151,70791,General Pest - Quarterly,1,129.00,129.00
+1152,70792,General Pest - Quarterly,1,129.00,129.00
+1153,70793,Initial Service,1,199.00,199.00
+1154,70794,General Pest - Quarterly,1,129.00,129.00
+1155,70794,Materials,1,45.00,45.00
+1156,70795,General Pest - Quarterly,1,129.00,129.00
+1157,70795,Materials,1,35.00,35.00
+1158,70796,General Pest - Quarterly,1,129.00,129.00
+1159,70797,General Pest - Quarterly,1,129.00,129.00
+1160,70798,Termite Inspection,1,95.00,95.00
+1161,70799,General Pest - Quarterly,1,129.00,129.00
+1162,70800,Rodent Exclusion,1,349.00,349.00
+1163,70800,Materials,1,45.00,45.00
+1164,70801,General Pest - Quarterly,1,129.00,129.00
+1165,70801,Materials,1,25.00,25.00
+1166,70802,General Pest - Quarterly,1,129.00,129.00
+1167,70802,Materials,1,60.00,60.00
+1168,70803,Rodent Exclusion,1,349.00,349.00
+1169,70804,Mosquito Treatment,1,79.00,79.00
+1170,70804,Materials,1,45.00,45.00
+1171,70805,Initial Service,1,199.00,199.00
+1172,70806,General Pest - Quarterly,1,129.00,129.00
+1173,70807,General Pest - Quarterly,1,129.00,129.00
+1174,70807,Materials,1,35.00,35.00
+1175,70808,General Pest - Quarterly,1,129.00,129.00
+1176,70809,General Pest - Quarterly,1,129.00,129.00
+1177,70809,Materials,1,45.00,45.00
+1178,70810,Mosquito Treatment,1,79.00,79.00
+1179,70811,General Pest - Quarterly,1,129.00,129.00
+1180,70812,General Pest - Quarterly,1,129.00,129.00
+1181,70812,Materials,1,45.00,45.00
+1182,70813,Initial Service,1,199.00,199.00
+1183,70813,Trip charge,1,25.00,25.00
+1184,70814,Termite Inspection,1,95.00,95.00
+1185,70815,General Pest - Quarterly,1,129.00,129.00
+1186,70815,Materials,1,60.00,60.00
+1187,70816,Mosquito Treatment,1,79.00,79.00
+1188,70817,General Pest - Quarterly,1,129.00,129.00
+1189,70818,General Pest - Quarterly,1,129.00,129.00
+1190,70818,Trip charge,1,25.00,25.00
+1191,70819,Mosquito Treatment,1,79.00,79.00
+1192,70819,Materials,1,15.00,15.00
+1193,70820,General Pest - Quarterly,1,129.00,129.00
+1194,70820,Trip charge,1,25.00,25.00
+1195,70821,General Pest - Quarterly,1,129.00,129.00
+1196,70822,Mosquito Treatment,1,79.00,79.00
+1197,70822,Materials,1,45.00,45.00
+1198,70823,Initial Service,1,199.00,199.00
+1199,70824,General Pest - Quarterly,1,129.00,129.00
+1200,70824,Materials,1,45.00,45.00
+1201,70825,Bed Bug Treatment,1,450.00,450.00
+1202,70826,General Pest - Quarterly,1,129.00,129.00
+1203,70827,General Pest - Quarterly,1,129.00,129.00
+1204,70827,Trip charge,1,25.00,25.00
+1205,70828,General Pest - Quarterly,1,129.00,129.00
+1206,70829,General Pest - Quarterly,1,129.00,129.00
+1207,70829,Trip charge,1,25.00,25.00
+1208,70830,Termite Inspection,1,95.00,95.00
+1209,70831,General Pest - Quarterly,1,129.00,129.00
+1210,70832,General Pest - Quarterly,1,129.00,129.00
+1211,70832,Materials,1,5.00,5.00
+1212,70833,General Pest - Quarterly,1,129.00,129.00
+1213,70833,Trip charge,1,25.00,25.00
+1214,70834,Initial Service,1,199.00,199.00
+1215,70834,Trip charge,1,25.00,25.00
+1216,70835,Initial Service,1,199.00,199.00
+1217,70835,Materials,1,25.00,25.00
+1218,70836,Termite Inspection,1,95.00,95.00
+1219,70836,Materials,1,45.00,45.00
+1220,70837,General Pest - Quarterly,1,129.00,129.00
+1221,70838,Termite Inspection,1,95.00,95.00
+1222,70839,Termite Inspection,1,95.00,95.00
+1223,70840,Initial Service,1,199.00,199.00
+1224,70840,Materials,1,25.00,25.00
+1225,70841,Initial Service,1,199.00,199.00
+1226,70842,Termite Inspection,1,95.00,95.00
+1227,70843,General Pest - Quarterly,1,129.00,129.00
+1228,70844,General Pest - Quarterly,1,129.00,129.00
+1229,70844,Materials,1,25.00,25.00
+1230,70845,General Pest - Quarterly,1,129.00,129.00
+1231,70846,General Pest - Quarterly,1,129.00,129.00
+1232,70847,General Pest - Quarterly,1,129.00,129.00
+1233,70848,Rodent Exclusion,1,349.00,349.00
+1234,70849,General Pest - Quarterly,1,129.00,129.00
+1235,70849,Materials,1,15.00,15.00
+1236,70850,Termite Inspection,1,95.00,95.00
+1237,70851,Mosquito Treatment,1,79.00,79.00
+1238,70852,Termite Inspection,1,95.00,95.00
+1239,70853,Initial Service,1,199.00,199.00
+1240,70854,General Pest - Quarterly,1,129.00,129.00
+1241,70855,Mosquito Treatment,1,79.00,79.00
+1242,70856,Termite Inspection,1,95.00,95.00
+1243,70857,Initial Service,1,199.00,199.00
+1244,70858,Mosquito Treatment,1,79.00,79.00
+1245,70859,General Pest - Quarterly,1,129.00,129.00
+1246,70859,Materials,1,15.00,15.00
+1247,70860,Initial Service,1,199.00,199.00
+1248,70861,Initial Service,1,199.00,199.00
+1249,70861,Materials,1,45.00,45.00
+1250,70862,General Pest - Quarterly,1,129.00,129.00
+1251,70863,General Pest - Quarterly,1,129.00,129.00
+1252,70864,Mosquito Treatment,1,79.00,79.00
+1253,70864,Materials,1,60.00,60.00
+1254,70865,Bed Bug Treatment,1,450.00,450.00
+1255,70866,General Pest - Quarterly,1,129.00,129.00
+1256,70867,Mosquito Treatment,1,79.00,79.00
+1257,70868,General Pest - Quarterly,1,129.00,129.00
+1258,70869,Mosquito Treatment,1,79.00,79.00
+1259,70870,Bed Bug Treatment,1,450.00,450.00
+1260,70871,General Pest - Quarterly,1,129.00,129.00
+1261,70871,Trip charge,1,25.00,25.00
+1262,70872,Initial Service,1,199.00,199.00
+1263,70872,Materials,1,25.00,25.00
+1264,70873,Rodent Exclusion,1,349.00,349.00
+1265,70874,General Pest - Quarterly,1,129.00,129.00
+1266,70875,Termite Inspection,1,95.00,95.00
+1267,70875,Materials,1,25.00,25.00
+1268,70876,General Pest - Quarterly,1,129.00,129.00
+1269,70877,Initial Service,1,199.00,199.00
+1270,70877,Trip charge,1,25.00,25.00
+1271,70878,Initial Service,1,199.00,199.00
+1272,70878,Materials,1,35.00,35.00
+1273,70879,Mosquito Treatment,1,79.00,79.00
+1274,70880,General Pest - Quarterly,1,129.00,129.00
+1275,70880,Materials,1,35.00,35.00
+1276,70881,General Pest - Quarterly,1,129.00,129.00
+1277,70882,Mosquito Treatment,1,79.00,79.00
+1278,70882,Materials,1,25.00,25.00
+1279,70883,Rodent Exclusion,1,349.00,349.00
+1280,70884,Rodent Exclusion,1,349.00,349.00
+1281,70885,General Pest - Quarterly,1,129.00,129.00
+1282,70886,General Pest - Quarterly,1,129.00,129.00
+1283,70887,Mosquito Treatment,1,79.00,79.00
+1284,70887,Materials,1,45.00,45.00
+1285,70888,Rodent Exclusion,1,349.00,349.00
+1286,70889,Mosquito Treatment,1,79.00,79.00
+1287,70889,Trip charge,1,25.00,25.00
+1288,70890,General Pest - Quarterly,1,129.00,129.00
+1289,70890,Materials,1,25.00,25.00
+1290,70891,Termite Inspection,1,95.00,95.00
+1291,70892,General Pest - Quarterly,1,129.00,129.00
+1292,70892,Materials,1,45.00,45.00
+1293,70893,Termite Inspection,1,95.00,95.00
+1294,70894,Bed Bug Treatment,1,450.00,450.00
+1295,70895,General Pest - Quarterly,1,129.00,129.00
+1296,70895,Materials,1,45.00,45.00
+1297,70896,General Pest - Quarterly,1,129.00,129.00
+1298,70897,General Pest - Quarterly,1,129.00,129.00
+1299,70897,Materials,1,45.00,45.00
+1300,70898,Mosquito Treatment,1,79.00,79.00
+1301,70899,Initial Service,1,199.00,199.00
+1302,70900,Bed Bug Treatment,1,450.00,450.00
+1303,70901,General Pest - Quarterly,1,129.00,129.00
+1304,70902,General Pest - Quarterly,1,129.00,129.00
+1305,70902,Materials,1,60.00,60.00
+1306,70903,Initial Service,1,199.00,199.00
+1307,70903,Materials,1,25.00,25.00
+1308,70904,General Pest - Quarterly,1,129.00,129.00
+1309,70905,Termite Inspection,1,95.00,95.00
+1310,70906,Termite Inspection,1,95.00,95.00
+1311,70907,Mosquito Treatment,1,79.00,79.00
+1312,70908,Rodent Exclusion,1,349.00,349.00
+1313,70909,Termite Inspection,1,95.00,95.00
+1314,70910,General Pest - Quarterly,1,129.00,129.00
+1315,70910,Trip charge,1,25.00,25.00
+1316,70911,General Pest - Quarterly,1,129.00,129.00
+1317,70912,Bed Bug Treatment,1,450.00,450.00
+1318,70912,Materials,1,60.00,60.00
+1319,70913,Termite Inspection,1,95.00,95.00
+1320,70914,Mosquito Treatment,1,79.00,79.00
+1321,70915,General Pest - Quarterly,1,129.00,129.00
+1322,70916,Bed Bug Treatment,1,450.00,450.00
+1323,70917,General Pest - Quarterly,1,129.00,129.00
+1324,70918,General Pest - Quarterly,1,129.00,129.00
+1325,70919,General Pest - Quarterly,1,129.00,129.00
+1326,70919,Materials,1,25.00,25.00
+1327,70920,Termite Inspection,1,95.00,95.00
+1328,70921,General Pest - Quarterly,1,129.00,129.00
+1329,70922,Bed Bug Treatment,1,450.00,450.00
+1330,70923,Termite Inspection,1,95.00,95.00
+1331,70924,Rodent Exclusion,1,349.00,349.00
+1332,70924,Materials,1,35.00,35.00
+1333,70925,General Pest - Quarterly,1,129.00,129.00
+1334,70926,Mosquito Treatment,1,79.00,79.00
+1335,70927,General Pest - Quarterly,1,129.00,129.00
+1336,70927,Materials,1,35.00,35.00
+1337,70928,General Pest - Quarterly,1,129.00,129.00
+1338,70928,Materials,1,60.00,60.00
+1339,70929,Termite Inspection,1,95.00,95.00
+1340,70929,Materials,1,60.00,60.00
+1341,70930,General Pest - Quarterly,1,129.00,129.00
+1342,70930,Materials,1,25.00,25.00
+1343,70931,Mosquito Treatment,1,79.00,79.00
+1344,70931,Materials,1,15.00,15.00
+1345,70932,Initial Service,1,199.00,199.00
+1346,70933,General Pest - Quarterly,1,129.00,129.00
+1347,70934,General Pest - Quarterly,1,129.00,129.00
+1348,70935,General Pest - Quarterly,1,129.00,129.00
+1349,70936,Termite Inspection,1,95.00,95.00
+1350,70936,Materials,1,60.00,60.00
+1351,70937,General Pest - Quarterly,1,129.00,129.00
+1352,70938,General Pest - Quarterly,1,129.00,129.00
+1353,70939,General Pest - Quarterly,1,129.00,129.00
+1354,70939,Materials,1,35.00,35.00
+1355,70940,Termite Inspection,1,95.00,95.00
+1356,70941,General Pest - Quarterly,1,129.00,129.00
+1357,70942,General Pest - Quarterly,1,129.00,129.00
+1358,70943,Bed Bug Treatment,1,450.00,450.00
+1359,70944,Initial Service,1,199.00,199.00
+1360,70945,Initial Service,1,199.00,199.00
+1361,70946,General Pest - Quarterly,1,129.00,129.00
+1362,70947,Termite Inspection,1,95.00,95.00
+1363,70948,General Pest - Quarterly,1,129.00,129.00
+1364,70948,Materials,1,45.00,45.00
+1365,70949,Bed Bug Treatment,1,450.00,450.00
+1366,70950,General Pest - Quarterly,1,129.00,129.00
+1367,70951,Termite Inspection,1,95.00,95.00
+1368,70952,General Pest - Quarterly,1,129.00,129.00
+1369,70953,General Pest - Quarterly,1,129.00,129.00
+1370,70954,Mosquito Treatment,1,79.00,79.00
+1371,70954,Trip charge,1,25.00,25.00
+1372,70955,General Pest - Quarterly,1,129.00,129.00
+1373,70956,Termite Inspection,1,95.00,95.00
+1374,70957,Initial Service,1,199.00,199.00
+1375,70957,Materials,1,35.00,35.00
+1376,70958,General Pest - Quarterly,1,129.00,129.00
+1377,70958,Materials,1,35.00,35.00
+1378,70959,Initial Service,1,199.00,199.00
+1379,70960,General Pest - Quarterly,1,129.00,129.00
+1380,70961,Rodent Exclusion,1,349.00,349.00
+1381,70962,General Pest - Quarterly,1,129.00,129.00
+1382,70963,General Pest - Quarterly,1,129.00,129.00
+1383,70964,General Pest - Quarterly,1,129.00,129.00
+1384,70965,Initial Service,1,199.00,199.00
+1385,70966,Mosquito Treatment,1,79.00,79.00
+1386,70967,General Pest - Quarterly,1,129.00,129.00
+1387,70968,General Pest - Quarterly,1,129.00,129.00
+1388,70969,Mosquito Treatment,1,79.00,79.00
+1389,70970,Mosquito Treatment,1,79.00,79.00
+1390,70970,Materials,1,60.00,60.00
+1391,70971,Mosquito Treatment,1,79.00,79.00
+1392,70972,General Pest - Quarterly,1,129.00,129.00
+1393,70973,General Pest - Quarterly,1,129.00,129.00
+1394,70973,Materials,1,15.00,15.00
+1395,70974,Termite Inspection,1,95.00,95.00
+1396,70975,Mosquito Treatment,1,79.00,79.00
+1397,70976,Termite Inspection,1,95.00,95.00
+1398,70976,Materials,1,35.00,35.00
+1399,70977,Termite Inspection,1,95.00,95.00
+1400,70977,Trip charge,1,25.00,25.00
+1401,70978,Bed Bug Treatment,1,450.00,450.00
+1402,70979,General Pest - Quarterly,1,129.00,129.00
+1403,70979,Materials,1,45.00,45.00
+1404,70980,Mosquito Treatment,1,79.00,79.00
+1405,70980,Materials,1,25.00,25.00
+1406,70981,Initial Service,1,199.00,199.00
+1407,70981,Materials,1,45.00,45.00
+1408,70982,General Pest - Quarterly,1,129.00,129.00
+1409,70982,Materials,1,25.00,25.00
+1410,70983,General Pest - Quarterly,1,129.00,129.00
+1411,70983,Trip charge,1,25.00,25.00
+1412,70984,Mosquito Treatment,1,79.00,79.00
+1413,70985,General Pest - Quarterly,1,129.00,129.00
+1414,70985,Materials,1,60.00,60.00
+1415,70986,Termite Inspection,1,95.00,95.00
+1416,70987,General Pest - Quarterly,1,129.00,129.00
+1417,70988,General Pest - Quarterly,1,129.00,129.00
+1418,70989,General Pest - Quarterly,1,129.00,129.00
+1419,70989,Materials,1,35.00,35.00
+1420,70990,General Pest - Quarterly,1,129.00,129.00
+1421,70991,Initial Service,1,199.00,199.00
+1422,70991,Materials,1,45.00,45.00
+1423,70992,Mosquito Treatment,1,79.00,79.00
+1424,70993,General Pest - Quarterly,1,129.00,129.00
+1425,70993,Materials,1,15.00,15.00
+1426,70994,General Pest - Quarterly,1,129.00,129.00
+1427,70994,Materials,1,15.00,15.00
+1428,70995,General Pest - Quarterly,1,129.00,129.00
+1429,70996,General Pest - Quarterly,1,129.00,129.00
+1430,70997,General Pest - Quarterly,1,129.00,129.00
+1431,70997,Materials,1,45.00,45.00
+1432,70997,Trip charge,1,25.00,25.00
+1433,70998,General Pest - Quarterly,1,129.00,129.00
+1434,70999,Initial Service,1,199.00,199.00
+1435,71000,General Pest - Quarterly,1,129.00,129.00
+1436,71001,Mosquito Treatment,1,79.00,79.00
+1437,71002,General Pest - Quarterly,1,129.00,129.00
+1438,71003,Bed Bug Treatment,1,450.00,450.00
+1439,71003,Materials,1,25.00,25.00
+1440,71003,Trip charge,1,25.00,25.00
+1441,71004,Initial Service,1,199.00,199.00
+1442,71004,Materials,1,60.00,60.00
+1443,71005,General Pest - Quarterly,1,129.00,129.00
+1444,71006,General Pest - Quarterly,1,129.00,129.00
+1445,71006,Materials,1,35.00,35.00
+1446,71007,Termite Inspection,1,95.00,95.00
+1447,71007,Materials,1,60.00,60.00
+1448,71007,Trip charge,1,25.00,25.00
+1449,71008,General Pest - Quarterly,1,129.00,129.00
+1450,71008,Trip charge,1,25.00,25.00
+1451,71009,Mosquito Treatment,1,79.00,79.00
+1452,71009,Materials,1,25.00,25.00
+1453,71010,Initial Service,1,199.00,199.00
+1454,71010,Materials,1,25.00,25.00
+1455,71011,General Pest - Quarterly,1,129.00,129.00
+1456,71011,Materials,1,50.00,50.00
+1457,71012,Rodent Exclusion,1,349.00,349.00
+1458,71013,Rodent Exclusion,1,349.00,349.00
+1459,71013,Trip charge,1,25.00,25.00
+1460,71014,General Pest - Quarterly,1,129.00,129.00
+1461,71014,Materials,1,25.00,25.00
+1462,71015,Termite Inspection,1,95.00,95.00
+1463,71015,Materials,1,35.00,35.00
+1464,71016,General Pest - Quarterly,1,129.00,129.00
+1465,71017,Bed Bug Treatment,1,450.00,450.00
+1466,71017,Materials,1,35.00,35.00
+1467,71018,General Pest - Quarterly,1,129.00,129.00
+1468,71018,Materials,1,60.00,60.00
+1469,71018,Trip charge,1,25.00,25.00
+1470,71019,General Pest - Quarterly,1,129.00,129.00
+1471,71019,Materials,1,15.00,15.00
+1472,71020,Termite Inspection,1,95.00,95.00
+1473,71020,Materials,1,25.00,25.00
+1474,71021,Termite Inspection,1,95.00,95.00
+1475,71022,General Pest - Quarterly,1,129.00,129.00
+1476,71022,Materials,1,45.00,45.00
+1477,71023,Termite Inspection,1,95.00,95.00
+1478,71023,Materials,1,25.00,25.00
+1479,71024,Rodent Exclusion,1,349.00,349.00
+1480,71024,Materials,1,60.00,60.00
+1481,71025,Initial Service,1,199.00,199.00
+1482,71025,Materials,1,45.00,45.00
+1483,71026,Termite Inspection,1,95.00,95.00
+1484,71026,Trip charge,1,25.00,25.00
+1485,71027,Rodent Exclusion,1,349.00,349.00
+1486,71028,Initial Service,1,199.00,199.00
+1487,71029,General Pest - Quarterly,1,129.00,129.00
+1488,71030,Mosquito Treatment,1,79.00,79.00
+1489,71030,Trip charge,1,25.00,25.00
+1490,71031,General Pest - Quarterly,1,129.00,129.00
+1491,71031,Materials,1,45.00,45.00
+1492,71032,General Pest - Quarterly,1,129.00,129.00
+1493,71033,General Pest - Quarterly,1,129.00,129.00
+1494,71034,Termite Inspection,1,95.00,95.00
+1495,71034,Trip charge,1,25.00,25.00
+1496,71035,Rodent Exclusion,1,349.00,349.00
+1497,71035,Materials,1,25.00,25.00
+1498,71036,General Pest - Quarterly,1,129.00,129.00
+1499,71037,General Pest - Quarterly,1,129.00,129.00
+1500,71038,Initial Service,1,199.00,199.00
+1501,71039,Mosquito Treatment,1,79.00,79.00
+1502,71040,Mosquito Treatment,1,79.00,79.00
+1503,71041,Bed Bug Treatment,1,450.00,450.00
+1504,71042,Initial Service,1,199.00,199.00
+1505,71042,Materials,1,60.00,60.00
+1506,71043,Mosquito Treatment,1,79.00,79.00
+1507,71044,General Pest - Quarterly,1,129.00,129.00
+1508,71044,Materials,1,60.00,60.00
+1509,71045,Termite Inspection,1,95.00,95.00
+1510,71046,Termite Inspection,1,95.00,95.00
+1511,71046,Trip charge,1,25.00,25.00
+1512,71047,General Pest - Quarterly,1,129.00,129.00
+1513,71047,Materials,1,35.00,35.00
+1514,71048,Initial Service,1,199.00,199.00
+1515,71049,General Pest - Quarterly,1,129.00,129.00
+1516,71049,Trip charge,1,25.00,25.00
+1517,71050,Initial Service,1,199.00,199.00
+1518,71051,Mosquito Treatment,1,79.00,79.00
+1519,71052,General Pest - Quarterly,1,129.00,129.00
+1520,71053,General Pest - Quarterly,1,129.00,129.00
+1521,71054,General Pest - Quarterly,1,129.00,129.00
+1522,71054,Trip charge,1,25.00,25.00
+1523,71055,Rodent Exclusion,1,349.00,349.00
+1524,71055,Materials,1,25.00,25.00
+1525,71056,Initial Service,1,199.00,199.00
+1526,71057,Rodent Exclusion,1,349.00,349.00
+1527,71057,Materials,1,45.00,45.00
+1528,71057,Trip charge,1,25.00,25.00
+1529,71058,General Pest - Quarterly,1,129.00,129.00
+1530,71058,Trip charge,1,25.00,25.00
+1531,71059,Termite Inspection,1,95.00,95.00
+1532,71060,Initial Service,1,199.00,199.00
+1533,71060,Trip charge,1,25.00,25.00
+1534,71061,General Pest - Quarterly,1,129.00,129.00
+1535,71062,General Pest - Quarterly,1,129.00,129.00
+1536,71062,Materials,1,45.00,45.00
+1537,71063,Initial Service,1,199.00,199.00
+1538,71064,General Pest - Quarterly,1,129.00,129.00
+1539,71065,General Pest - Quarterly,1,129.00,129.00
+1540,71066,General Pest - Quarterly,1,129.00,129.00
+1541,71066,Trip charge,1,25.00,25.00
+1542,71067,General Pest - Quarterly,1,129.00,129.00
+1543,71068,General Pest - Quarterly,1,129.00,129.00
+1544,71069,Initial Service,1,199.00,199.00
+1545,71070,Termite Inspection,1,95.00,95.00
+1546,71070,Materials,1,25.00,25.00
+1547,71071,Termite Inspection,1,95.00,95.00
+1548,71072,General Pest - Quarterly,1,129.00,129.00
+1549,71073,Rodent Exclusion,1,349.00,349.00
+1550,71074,General Pest - Quarterly,1,129.00,129.00
+1551,71074,Materials,1,60.00,60.00
+1552,71074,Trip charge,1,25.00,25.00
+1553,71075,General Pest - Quarterly,1,129.00,129.00
+1554,71075,Materials,1,45.00,45.00
+1555,71076,General Pest - Quarterly,1,129.00,129.00
+1556,71077,General Pest - Quarterly,1,129.00,129.00
+1557,71078,General Pest - Quarterly,1,129.00,129.00
+1558,71079,Termite Inspection,1,95.00,95.00
+1559,71080,General Pest - Quarterly,1,129.00,129.00
+1560,71080,Materials,1,45.00,45.00
+1561,71080,Trip charge,1,25.00,25.00
+1562,71081,General Pest - Quarterly,1,129.00,129.00
+1563,71081,Materials,1,45.00,45.00
+1564,71082,General Pest - Quarterly,1,129.00,129.00
+1565,71083,Rodent Exclusion,1,349.00,349.00
+1566,71084,Termite Inspection,1,95.00,95.00
+1567,71084,Materials,1,60.00,60.00
+1568,71084,Trip charge,1,25.00,25.00
+1569,71085,Mosquito Treatment,1,79.00,79.00
+1570,71086,General Pest - Quarterly,1,129.00,129.00
+1571,71087,Rodent Exclusion,1,349.00,349.00
+1572,71088,General Pest - Quarterly,1,129.00,129.00
+1573,71089,General Pest - Quarterly,1,129.00,129.00
+1574,71090,General Pest - Quarterly,1,129.00,129.00
+1575,71091,Rodent Exclusion,1,349.00,349.00
+1576,71092,Initial Service,1,199.00,199.00
+1577,71093,Bed Bug Treatment,1,450.00,450.00
+1578,71094,General Pest - Quarterly,1,129.00,129.00
+1579,71094,Materials,1,25.00,25.00
+1580,71094,Trip charge,1,25.00,25.00
+1581,71095,Initial Service,1,199.00,199.00
+1582,71096,General Pest - Quarterly,1,129.00,129.00
+1583,71097,General Pest - Quarterly,1,129.00,129.00
+1584,71098,Initial Service,1,199.00,199.00
+1585,71099,General Pest - Quarterly,1,129.00,129.00
+1586,71100,Termite Inspection,1,95.00,95.00
+1587,71100,Materials,1,60.00,60.00
+1588,71101,General Pest - Quarterly,1,129.00,129.00
+1589,71101,Materials,1,15.00,15.00
+1590,71102,Termite Inspection,1,95.00,95.00
+1591,71102,Materials,1,60.00,60.00
+1592,71103,Termite Inspection,1,95.00,95.00
+1593,71103,Materials,1,35.00,35.00
+1594,71104,General Pest - Quarterly,1,129.00,129.00
+1595,71105,General Pest - Quarterly,1,129.00,129.00
+1596,71105,Trip charge,1,25.00,25.00
+1597,71106,General Pest - Quarterly,1,129.00,129.00
+1598,71106,Materials,1,15.00,15.00
+1599,71107,Initial Service,1,199.00,199.00
+1600,71107,Materials,1,60.00,60.00
+1601,71107,Trip charge,1,25.00,25.00
+1602,71108,General Pest - Quarterly,1,129.00,129.00
+1603,71109,General Pest - Quarterly,1,129.00,129.00
+1604,71109,Materials,1,45.00,45.00
+1605,71110,General Pest - Quarterly,1,129.00,129.00
+1606,71110,Materials,1,35.00,35.00
+1607,71110,Trip charge,1,25.00,25.00
+1608,71111,General Pest - Quarterly,1,129.00,129.00
+1609,71112,Mosquito Treatment,1,79.00,79.00
+1610,71113,Mosquito Treatment,1,79.00,79.00
+1611,71113,Materials,1,60.00,60.00
+1612,71114,General Pest - Quarterly,1,129.00,129.00
+1613,71114,Materials,1,25.00,25.00
+1614,71115,Termite Inspection,1,95.00,95.00
+1615,71116,General Pest - Quarterly,1,129.00,129.00
+1616,71116,Trip charge,1,25.00,25.00
+1617,71117,Termite Inspection,1,95.00,95.00
+1618,71117,Trip charge,1,25.00,25.00
+1619,71118,Mosquito Treatment,1,79.00,79.00
+1620,71119,General Pest - Quarterly,1,129.00,129.00
+1621,71119,Materials,1,25.00,25.00
+1622,71119,Trip charge,1,25.00,25.00
+1623,71120,General Pest - Quarterly,1,129.00,129.00
+1624,71121,General Pest - Quarterly,1,129.00,129.00
+1625,71122,General Pest - Quarterly,1,129.00,129.00
+1626,71122,Materials,1,45.00,45.00
+1627,71122,Trip charge,1,25.00,25.00
+1628,71123,Rodent Exclusion,1,349.00,349.00
+1629,71123,Materials,1,25.00,25.00
+1630,71124,General Pest - Quarterly,1,129.00,129.00
+1631,71124,Materials,1,15.00,15.00
+1632,71124,Trip charge,1,25.00,25.00
+1633,71125,General Pest - Quarterly,1,129.00,129.00
+1634,71126,Initial Service,1,199.00,199.00
+1635,71127,General Pest - Quarterly,1,129.00,129.00
+1636,71128,General Pest - Quarterly,1,129.00,129.00
+1637,71129,Initial Service,1,199.00,199.00
+1638,71130,Initial Service,1,199.00,199.00
+1639,71130,Materials,1,35.00,35.00
+1640,71131,Rodent Exclusion,1,349.00,349.00
+1641,71131,Trip charge,1,25.00,25.00
+1642,71132,General Pest - Quarterly,1,129.00,129.00
+1643,71133,General Pest - Quarterly,1,129.00,129.00
+1644,71133,Trip charge,1,25.00,25.00
+1645,71134,Initial Service,1,199.00,199.00
+1646,71135,Mosquito Treatment,1,79.00,79.00
+1647,71136,General Pest - Quarterly,1,129.00,129.00
+1648,71137,General Pest - Quarterly,1,129.00,129.00
+1649,71138,General Pest - Quarterly,1,129.00,129.00
+1650,71138,Materials,1,15.00,15.00
+1651,71139,Initial Service,1,199.00,199.00
+1652,71140,General Pest - Quarterly,1,129.00,129.00
+1653,71141,General Pest - Quarterly,1,129.00,129.00
+1654,71141,Materials,1,35.00,35.00
+1655,71142,General Pest - Quarterly,1,129.00,129.00
+1656,71143,General Pest - Quarterly,1,129.00,129.00
+1657,71144,Termite Inspection,1,95.00,95.00
+1658,71145,General Pest - Quarterly,1,129.00,129.00
+1659,71145,Materials,1,35.00,35.00
+1660,71146,Termite Inspection,1,95.00,95.00
+1661,71146,Trip charge,1,25.00,25.00
+1662,71147,Mosquito Treatment,1,79.00,79.00
+1663,71147,Materials,1,35.00,35.00
+1664,71148,Rodent Exclusion,1,349.00,349.00
+1665,71149,General Pest - Quarterly,1,129.00,129.00
+1666,71149,Materials,1,35.00,35.00
+1667,71149,Trip charge,1,25.00,25.00
+1668,71150,General Pest - Quarterly,1,129.00,129.00
+1669,71150,Trip charge,1,25.00,25.00
+1670,71151,General Pest - Quarterly,1,129.00,129.00
+1671,71151,Materials,1,60.00,60.00
+1672,71151,Trip charge,1,25.00,25.00
+1673,71152,Termite Inspection,1,95.00,95.00
+1674,71152,Materials,1,35.00,35.00
+1675,71152,Trip charge,1,25.00,25.00
+1676,71153,Termite Inspection,1,95.00,95.00
+1677,71154,General Pest - Quarterly,1,129.00,129.00
+1678,71155,Initial Service,1,199.00,199.00
+1679,71155,Materials,1,35.00,35.00
+1680,71156,General Pest - Quarterly,1,129.00,129.00
+1681,71156,Trip charge,1,25.00,25.00
+1682,71157,General Pest - Quarterly,1,129.00,129.00
+1683,71158,General Pest - Quarterly,1,129.00,129.00
+1684,71159,General Pest - Quarterly,1,129.00,129.00
+1685,71160,Termite Inspection,1,95.00,95.00
+1686,71161,General Pest - Quarterly,1,129.00,129.00
+1687,71162,Bed Bug Treatment,1,450.00,450.00
+1688,71163,Initial Service,1,199.00,199.00
+1689,71163,Materials,1,35.00,35.00
+1690,71164,Mosquito Treatment,1,79.00,79.00
+1691,71165,General Pest - Quarterly,1,129.00,129.00
+1692,71165,Materials,1,45.00,45.00
+1693,71166,General Pest - Quarterly,1,129.00,129.00
+1694,71166,Trip charge,1,25.00,25.00
+1695,71167,Bed Bug Treatment,1,450.00,450.00
+1696,71167,Trip charge,1,25.00,25.00
+1697,71168,General Pest - Quarterly,1,129.00,129.00
+1698,71168,Materials,1,35.00,35.00
+1699,71169,Initial Service,1,199.00,199.00
+1700,71170,Termite Inspection,1,95.00,95.00
+1701,71170,Materials,1,15.00,15.00
+1702,71171,Mosquito Treatment,1,79.00,79.00
+1703,71172,Mosquito Treatment,1,79.00,79.00
+1704,71173,Termite Inspection,1,95.00,95.00
+1705,71173,Trip charge,1,25.00,25.00
+1706,71174,General Pest - Quarterly,1,129.00,129.00
+1707,71174,Materials,1,45.00,45.00
+1708,71174,Trip charge,1,25.00,25.00
+1709,71175,Mosquito Treatment,1,79.00,79.00
+1710,71175,Materials,1,60.00,60.00
+1711,71176,Initial Service,1,199.00,199.00
+1712,71176,Trip charge,1,25.00,25.00
+1713,71177,Bed Bug Treatment,1,450.00,450.00
+1714,71178,General Pest - Quarterly,1,129.00,129.00
+1715,71178,Materials,1,45.00,45.00
+1716,71179,General Pest - Quarterly,1,129.00,129.00
+1717,71179,Materials,1,25.00,25.00
+1718,71180,General Pest - Quarterly,1,129.00,129.00
+1719,71180,Trip charge,1,25.00,25.00
+1720,71181,Bed Bug Treatment,1,450.00,450.00
+1721,71181,Trip charge,1,25.00,25.00
+1722,71182,Mosquito Treatment,1,79.00,79.00
+1723,71182,Trip charge,1,25.00,25.00
+1724,71183,General Pest - Quarterly,1,129.00,129.00
+1725,71183,Materials,1,45.00,45.00
+1726,71184,General Pest - Quarterly,1,129.00,129.00
+1727,71185,General Pest - Quarterly,1,129.00,129.00
+1728,71186,General Pest - Quarterly,1,129.00,129.00
+1729,71187,Termite Inspection,1,95.00,95.00
+1730,71187,Materials,1,15.00,15.00
+1731,71188,Termite Inspection,1,95.00,95.00
+1732,71189,General Pest - Quarterly,1,129.00,129.00
+1733,71190,General Pest - Quarterly,1,129.00,129.00
+1734,71191,Rodent Exclusion,1,349.00,349.00
+1735,71192,General Pest - Quarterly,1,129.00,129.00
+1736,71193,Rodent Exclusion,1,349.00,349.00
+1737,71194,General Pest - Quarterly,1,129.00,129.00
+1738,71195,Termite Inspection,1,95.00,95.00
+1739,71196,General Pest - Quarterly,1,129.00,129.00
+1740,71196,Materials,1,25.00,25.00
+1741,71197,Bed Bug Treatment,1,450.00,450.00
+1742,71197,Materials,1,35.00,35.00
+1743,71198,Initial Service,1,199.00,199.00
+1744,71199,Initial Service,1,199.00,199.00
+1745,71200,General Pest - Quarterly,1,129.00,129.00
+1746,71201,General Pest - Quarterly,1,129.00,129.00
+1747,71201,Trip charge,1,25.00,25.00
+1748,71202,General Pest - Quarterly,1,129.00,129.00
+1749,71203,General Pest - Quarterly,1,129.00,129.00
+1750,71204,General Pest - Quarterly,1,129.00,129.00
+1751,71205,General Pest - Quarterly,1,129.00,129.00
+1752,71206,Mosquito Treatment,1,79.00,79.00
+1753,71207,General Pest - Quarterly,1,129.00,129.00
+1754,71207,Materials,1,60.00,60.00
+1755,71208,General Pest - Quarterly,1,129.00,129.00
+1756,71209,Mosquito Treatment,1,79.00,79.00
+1757,71210,General Pest - Quarterly,1,129.00,129.00
+1758,71211,Mosquito Treatment,1,79.00,79.00
+1759,71212,General Pest - Quarterly,1,129.00,129.00
+1760,71212,Materials,1,45.00,45.00
+1761,71213,General Pest - Quarterly,1,129.00,129.00
+1762,71213,Trip charge,1,25.00,25.00
+1763,71214,General Pest - Quarterly,1,129.00,129.00
+1764,71215,Initial Service,1,199.00,199.00
+1765,71216,Initial Service,1,199.00,199.00
+1766,71217,Mosquito Treatment,1,79.00,79.00
+1767,71218,Termite Inspection,1,95.00,95.00
+1768,71218,Trip charge,1,25.00,25.00
+1769,71219,General Pest - Quarterly,1,129.00,129.00
+1770,71220,General Pest - Quarterly,1,129.00,129.00
+1771,71221,General Pest - Quarterly,1,129.00,129.00
+1772,71221,Materials,1,45.00,45.00
+1773,71222,General Pest - Quarterly,1,129.00,129.00
+1774,71223,Mosquito Treatment,1,79.00,79.00
+1775,71224,General Pest - Quarterly,1,129.00,129.00
+1776,71225,General Pest - Quarterly,1,129.00,129.00
+1777,71226,General Pest - Quarterly,1,129.00,129.00
+1778,71227,General Pest - Quarterly,1,129.00,129.00
+1779,71227,Materials,1,60.00,60.00
+1780,71228,Initial Service,1,199.00,199.00
+1781,71228,Trip charge,1,25.00,25.00
+1782,71229,Rodent Exclusion,1,349.00,349.00
+1783,71229,Trip charge,1,25.00,25.00
+1784,71230,General Pest - Quarterly,1,129.00,129.00
+1785,71231,Initial Service,1,199.00,199.00
+1786,71232,General Pest - Quarterly,1,129.00,129.00
+1787,71232,Materials,1,35.00,35.00
+1788,71233,Mosquito Treatment,1,79.00,79.00
+1789,71233,Materials,1,35.00,35.00
+1790,71234,General Pest - Quarterly,1,129.00,129.00
+1791,71235,General Pest - Quarterly,1,129.00,129.00
+1792,71236,General Pest - Quarterly,1,129.00,129.00
+1793,71237,Initial Service,1,199.00,199.00
+1794,71237,Trip charge,1,25.00,25.00
+1795,71238,General Pest - Quarterly,1,129.00,129.00
+1796,71238,Materials,1,15.00,15.00
+1797,71239,General Pest - Quarterly,1,129.00,129.00
+1798,71239,Materials,1,25.00,25.00
+1799,71239,Trip charge,1,25.00,25.00
+1800,71240,General Pest - Quarterly,1,129.00,129.00
+1801,71241,Termite Inspection,1,95.00,95.00
+1802,71241,Materials,1,25.00,25.00
+1803,71242,General Pest - Quarterly,1,129.00,129.00
+1804,71242,Materials,1,15.00,15.00
+1805,71243,Rodent Exclusion,1,349.00,349.00
+1806,71244,General Pest - Quarterly,1,129.00,129.00
+1807,71244,Materials,1,35.00,35.00
+1808,71244,Trip charge,1,25.00,25.00
+1809,71245,General Pest - Quarterly,1,129.00,129.00
+1810,71245,Materials,1,60.00,60.00
+1811,71246,Mosquito Treatment,1,79.00,79.00
+1812,71247,Mosquito Treatment,1,79.00,79.00
+1813,71248,General Pest - Quarterly,1,129.00,129.00
+1814,71249,Rodent Exclusion,1,349.00,349.00
+1815,71249,Materials,1,35.00,35.00
+1816,71250,General Pest - Quarterly,1,129.00,129.00
+1817,71250,Materials,1,60.00,60.00
+1818,71250,Trip charge,1,25.00,25.00
+1819,71251,Mosquito Treatment,1,79.00,79.00
+1820,71251,Materials,1,35.00,35.00
+1821,71252,Termite Inspection,1,95.00,95.00
+1822,71252,Materials,1,15.00,15.00
+1823,71253,General Pest - Quarterly,1,129.00,129.00
+1824,71254,Initial Service,1,199.00,199.00
+1825,71255,General Pest - Quarterly,1,129.00,129.00
+1826,71256,Initial Service,1,199.00,199.00
+1827,71256,Trip charge,1,25.00,25.00
+1828,71257,General Pest - Quarterly,1,129.00,129.00
+1829,71258,Termite Inspection,1,95.00,95.00
+1830,71258,Materials,1,15.00,15.00
+1831,71259,Termite Inspection,1,95.00,95.00
+1832,71260,Bed Bug Treatment,1,450.00,450.00
+1833,71261,Termite Inspection,1,95.00,95.00
+1834,71261,Materials,1,60.00,60.00
+1835,71262,Rodent Exclusion,1,349.00,349.00
+1836,71262,Materials,1,15.00,15.00
+1837,71262,Trip charge,1,25.00,25.00
+1838,71263,General Pest - Quarterly,1,129.00,129.00
+1839,71264,Mosquito Treatment,1,79.00,79.00
+1840,71264,Materials,1,15.00,15.00
+1841,71265,General Pest - Quarterly,1,129.00,129.00
+1842,71266,Rodent Exclusion,1,349.00,349.00
+1843,71266,Materials,1,45.00,45.00
+1844,71267,General Pest - Quarterly,1,129.00,129.00
+1845,71267,Trip charge,1,25.00,25.00
+1846,71268,Mosquito Treatment,1,79.00,79.00
+1847,71269,General Pest - Quarterly,1,129.00,129.00
+1848,71270,Bed Bug Treatment,1,450.00,450.00
+1849,71270,Materials,1,60.00,60.00
+1850,71271,General Pest - Quarterly,1,129.00,129.00
+1851,71272,General Pest - Quarterly,1,129.00,129.00
+1852,71272,Materials,1,25.00,25.00
+1853,71273,General Pest - Quarterly,1,129.00,129.00
+1854,71274,Mosquito Treatment,1,79.00,79.00
+1855,71275,General Pest - Quarterly,1,129.00,129.00
+1856,71275,Materials,1,25.00,25.00
+1857,71276,Mosquito Treatment,1,79.00,79.00
+1858,71277,General Pest - Quarterly,1,129.00,129.00
+1859,71277,Materials,1,25.00,25.00
+1860,71278,Initial Service,1,199.00,199.00
+1861,71279,General Pest - Quarterly,1,129.00,129.00
+1862,71279,Materials,1,35.00,35.00
+1863,71280,Bed Bug Treatment,1,450.00,450.00
+1864,71281,General Pest - Quarterly,1,129.00,129.00
+1865,71281,Trip charge,1,25.00,25.00
+1866,71282,General Pest - Quarterly,1,129.00,129.00
+1867,71282,Materials,1,45.00,45.00
+1868,71283,Rodent Exclusion,1,349.00,349.00
+1869,71284,General Pest - Quarterly,1,129.00,129.00
+1870,71285,Initial Service,1,199.00,199.00
+1871,71286,Mosquito Treatment,1,79.00,79.00
+1872,71287,General Pest - Quarterly,1,129.00,129.00
+1873,71288,Mosquito Treatment,1,79.00,79.00
+1874,71288,Materials,1,25.00,25.00
+1875,71289,Initial Service,1,199.00,199.00
+1876,71289,Trip charge,1,25.00,25.00
+1877,71290,Termite Inspection,1,95.00,95.00
+1878,71291,General Pest - Quarterly,1,129.00,129.00
+1879,71292,General Pest - Quarterly,1,129.00,129.00
+1880,71292,Materials,1,60.00,60.00
+1881,71293,General Pest - Quarterly,1,129.00,129.00
+1882,71294,Bed Bug Treatment,1,450.00,450.00
+1883,71295,General Pest - Quarterly,1,129.00,129.00
+1884,71296,General Pest - Quarterly,1,129.00,129.00
+1885,71297,General Pest - Quarterly,1,129.00,129.00
+1886,71297,Materials,1,60.00,60.00
+1887,71298,General Pest - Quarterly,1,129.00,129.00
+1888,71298,Trip charge,1,25.00,25.00
+1889,71299,General Pest - Quarterly,1,129.00,129.00
+1890,71300,Mosquito Treatment,1,79.00,79.00
+1891,71301,General Pest - Quarterly,1,129.00,129.00
+1892,71302,Mosquito Treatment,1,79.00,79.00
+1893,71303,General Pest - Quarterly,1,129.00,129.00
+1894,71303,Materials,1,35.00,35.00
+1895,71304,Termite Inspection,1,95.00,95.00
+1896,71304,Materials,1,35.00,35.00
+1897,71305,Bed Bug Treatment,1,450.00,450.00
+1898,71305,Materials,1,35.00,35.00
+1899,71306,General Pest - Quarterly,1,129.00,129.00
+1900,71307,Bed Bug Treatment,1,450.00,450.00
+1901,71308,General Pest - Quarterly,1,129.00,129.00
+1902,71309,Initial Service,1,199.00,199.00
+1903,71309,Trip charge,1,25.00,25.00
+1904,71310,General Pest - Quarterly,1,129.00,129.00
+1905,71311,General Pest - Quarterly,1,129.00,129.00
+1906,71312,Initial Service,1,199.00,199.00
+1907,71312,Materials,1,25.00,25.00
+1908,71313,Initial Service,1,199.00,199.00
+1909,71314,Mosquito Treatment,1,79.00,79.00
+1910,71314,Materials,1,25.00,25.00
+1911,71314,Trip charge,1,25.00,25.00
+1912,71315,General Pest - Quarterly,1,129.00,129.00
+1913,71315,Trip charge,1,25.00,25.00
+1914,71316,Termite Inspection,1,95.00,95.00
+1915,71317,General Pest - Quarterly,1,129.00,129.00
+1916,71318,General Pest - Quarterly,1,129.00,129.00
+1917,71318,Trip charge,1,25.00,25.00
+1918,71319,Initial Service,1,199.00,199.00
+1919,71319,Materials,1,15.00,15.00
+1920,71320,Mosquito Treatment,1,79.00,79.00
+1921,71320,Trip charge,1,25.00,25.00
+1922,71321,General Pest - Quarterly,1,129.00,129.00
+1923,71322,Termite Inspection,1,95.00,95.00
+1924,71323,General Pest - Quarterly,1,129.00,129.00
+1925,71323,Materials,1,15.00,15.00
+1926,71324,General Pest - Quarterly,1,129.00,129.00
+1927,71325,Initial Service,1,199.00,199.00
+1928,71325,Trip charge,1,25.00,25.00
+1929,71326,General Pest - Quarterly,1,129.00,129.00
+1930,71326,Materials,1,60.00,60.00
+1931,71327,Initial Service,1,199.00,199.00
+1932,71328,General Pest - Quarterly,1,129.00,129.00
+1933,71328,Materials,1,60.00,60.00
+1934,71329,Termite Inspection,1,95.00,95.00
+1935,71330,General Pest - Quarterly,1,129.00,129.00
+1936,71330,Materials,1,35.00,35.00
+1937,71331,General Pest - Quarterly,1,129.00,129.00
+1938,71331,Trip charge,1,25.00,25.00
+1939,71332,General Pest - Quarterly,1,129.00,129.00
+1940,71332,Trip charge,1,15.00,15.00
+1941,71333,General Pest - Quarterly,1,129.00,129.00
+1942,71334,General Pest - Quarterly,1,129.00,129.00
+1943,71335,General Pest - Quarterly,1,129.00,129.00
+1944,71335,Materials,1,15.00,15.00
+1945,71336,Mosquito Treatment,1,79.00,79.00
+1946,71336,Materials,1,60.00,60.00
+1947,71337,General Pest - Quarterly,1,129.00,129.00
+1948,71337,Materials,1,60.00,60.00
+1949,71338,General Pest - Quarterly,1,129.00,129.00
+1950,71338,Trip charge,1,25.00,25.00
+1951,71339,Initial Service,1,199.00,199.00
+1952,71339,Materials,1,35.00,35.00
+1953,71340,Rodent Exclusion,1,349.00,349.00
+1954,71340,Trip charge,1,25.00,25.00
+1955,71341,General Pest - Quarterly,1,129.00,129.00
+1956,71342,Rodent Exclusion,1,349.00,349.00
+1957,71342,Materials,1,60.00,60.00
+1958,71342,Trip charge,1,25.00,25.00
+1959,71343,General Pest - Quarterly,1,129.00,129.00
+1960,71343,Trip charge,1,25.00,25.00
+1961,71344,General Pest - Quarterly,1,129.00,129.00
+1962,71345,General Pest - Quarterly,1,129.00,129.00
+1963,71346,General Pest - Quarterly,1,129.00,129.00
+1964,71346,Trip charge,1,25.00,25.00
+1965,71347,General Pest - Quarterly,1,129.00,129.00
+1966,71348,Termite Inspection,1,95.00,95.00
+1967,71349,Mosquito Treatment,1,79.00,79.00
+1968,71350,Bed Bug Treatment,1,450.00,450.00
+1969,71351,General Pest - Quarterly,1,129.00,129.00
+1970,71352,Mosquito Treatment,1,79.00,79.00
+1971,71353,Rodent Exclusion,1,349.00,349.00
+1972,71353,Materials,1,15.00,15.00
+1973,71353,Trip charge,1,25.00,25.00
+1974,71354,Initial Service,1,199.00,199.00
+1975,71355,Bed Bug Treatment,1,450.00,450.00
+1976,71356,General Pest - Quarterly,1,129.00,129.00
+1977,71356,Materials,1,60.00,60.00
+1978,71357,Rodent Exclusion,1,349.00,349.00
+1979,71358,General Pest - Quarterly,1,129.00,129.00
+1980,71359,Termite Inspection,1,95.00,95.00
+1981,71359,Materials,1,25.00,25.00
+1982,71360,Rodent Exclusion,1,349.00,349.00
+1983,71361,General Pest - Quarterly,1,129.00,129.00
+1984,71361,Materials,1,25.00,25.00
+1985,71362,General Pest - Quarterly,1,129.00,129.00
+1986,71362,Materials,1,15.00,15.00
+1987,71363,Mosquito Treatment,1,79.00,79.00
+1988,71364,General Pest - Quarterly,1,129.00,129.00
+1989,71364,Materials,1,15.00,15.00
+1990,71365,General Pest - Quarterly,1,129.00,129.00
+1991,71366,General Pest - Quarterly,1,129.00,129.00
+1992,71367,Termite Inspection,1,95.00,95.00
+1993,71367,Materials,1,45.00,45.00
+1994,71368,General Pest - Quarterly,1,129.00,129.00
+1995,71368,Materials,1,60.00,60.00
+1996,71369,General Pest - Quarterly,1,129.00,129.00
+1997,71370,Rodent Exclusion,1,349.00,349.00
+1998,71370,Trip charge,1,25.00,25.00
+1999,71371,General Pest - Quarterly,1,129.00,129.00
+2000,71372,General Pest - Quarterly,1,129.00,129.00
+2001,71373,Bed Bug Treatment,1,450.00,450.00
+2002,71373,Materials,1,25.00,25.00
+2003,71374,General Pest - Quarterly,1,129.00,129.00
+2004,71374,Trip charge,1,25.00,25.00
+2005,71375,General Pest - Quarterly,1,129.00,129.00
+2006,71375,Materials,1,15.00,15.00
+2007,71376,General Pest - Quarterly,1,129.00,129.00
+2008,71377,Termite Inspection,1,95.00,95.00
+2009,71378,Mosquito Treatment,1,79.00,79.00
+2010,71378,Materials,1,15.00,15.00
+2011,71379,General Pest - Quarterly,1,129.00,129.00
+2012,71380,Termite Inspection,1,95.00,95.00
+2013,71380,Materials,1,15.00,15.00
+2014,71381,Rodent Exclusion,1,349.00,349.00
+2015,71382,Rodent Exclusion,1,349.00,349.00
+2016,71383,Bed Bug Treatment,1,450.00,450.00
+2017,71383,Materials,1,35.00,35.00
+2018,71384,Bed Bug Treatment,1,450.00,450.00
+2019,71385,General Pest - Quarterly,1,129.00,129.00
+2020,71386,Rodent Exclusion,1,349.00,349.00
+2021,71387,Bed Bug Treatment,1,450.00,450.00
+2022,71388,General Pest - Quarterly,1,129.00,129.00
+2023,71389,General Pest - Quarterly,1,129.00,129.00
+2024,71390,General Pest - Quarterly,1,129.00,129.00
+2025,71391,General Pest - Quarterly,1,129.00,129.00
+2026,71391,Trip charge,1,25.00,25.00
+2027,71392,General Pest - Quarterly,1,129.00,129.00
+2028,71393,General Pest - Quarterly,1,129.00,129.00
+2029,71394,Mosquito Treatment,1,79.00,79.00
+2030,71395,Termite Inspection,1,95.00,95.00
+2031,71396,General Pest - Quarterly,1,129.00,129.00
+2032,71396,Materials,1,45.00,45.00
+2033,71397,General Pest - Quarterly,1,129.00,129.00
+2034,71397,Materials,1,15.00,15.00
+2035,71398,Mosquito Treatment,1,79.00,79.00
+2036,71398,Materials,1,60.00,60.00
+2037,71399,General Pest - Quarterly,1,129.00,129.00
+2038,71400,Termite Inspection,1,95.00,95.00
+2039,71400,Trip charge,1,25.00,25.00
+2040,71401,General Pest - Quarterly,1,129.00,129.00
+2041,71402,General Pest - Quarterly,1,129.00,129.00
+2042,71402,Materials,1,45.00,45.00
+2043,71403,Mosquito Treatment,1,79.00,79.00
+2044,71404,General Pest - Quarterly,1,129.00,129.00
+2045,71404,Materials,1,15.00,15.00
+2046,71405,Bed Bug Treatment,1,450.00,450.00
+2047,71406,General Pest - Quarterly,1,129.00,129.00
+2048,71406,Materials,1,25.00,25.00
+2049,71407,Termite Inspection,1,95.00,95.00
+2050,71408,General Pest - Quarterly,1,129.00,129.00
+2051,71408,Trip charge,1,25.00,25.00
+2052,71409,General Pest - Quarterly,1,129.00,129.00
+2053,71410,Termite Inspection,1,95.00,95.00
+2054,71411,Mosquito Treatment,1,79.00,79.00
+2055,71412,General Pest - Quarterly,1,129.00,129.00
+2056,71412,Materials,1,15.00,15.00
+2057,71413,Termite Inspection,1,95.00,95.00
+2058,71413,Materials,1,45.00,45.00
+2059,71414,Mosquito Treatment,1,79.00,79.00
+2060,71415,Mosquito Treatment,1,79.00,79.00
+2061,71416,General Pest - Quarterly,1,129.00,129.00
+2062,71417,Initial Service,1,199.00,199.00
+2063,71418,General Pest - Quarterly,1,129.00,129.00
+2064,71419,Mosquito Treatment,1,79.00,79.00
+2065,71420,General Pest - Quarterly,1,129.00,129.00
+2066,71420,Materials,1,60.00,60.00
+2067,71420,Trip charge,1,25.00,25.00
+2068,71421,General Pest - Quarterly,1,129.00,129.00
+2069,71422,Mosquito Treatment,1,79.00,79.00
+2070,71422,Materials,1,60.00,60.00
+2071,71423,Rodent Exclusion,1,349.00,349.00
+2072,71424,Rodent Exclusion,1,349.00,349.00
+2073,71425,General Pest - Quarterly,1,129.00,129.00
+2074,71426,General Pest - Quarterly,1,129.00,129.00
+2075,71426,Materials,1,15.00,15.00
+2076,71427,General Pest - Quarterly,1,129.00,129.00
+2077,71427,Materials,1,25.00,25.00
+2078,71427,Trip charge,1,25.00,25.00
+2079,71428,General Pest - Quarterly,1,129.00,129.00
+2080,71429,Initial Service,1,199.00,199.00
+2081,71429,Materials,1,25.00,25.00
+2082,71430,Initial Service,1,199.00,199.00
+2083,71430,Materials,1,35.00,35.00
+2084,71431,General Pest - Quarterly,1,129.00,129.00
+2085,71432,General Pest - Quarterly,1,129.00,129.00
+2086,71433,Rodent Exclusion,1,349.00,349.00
+2087,71433,Materials,1,15.00,15.00
+2088,71434,General Pest - Quarterly,1,129.00,129.00
+2089,71434,Materials,1,15.00,15.00
+2090,71435,General Pest - Quarterly,1,129.00,129.00
+2091,71435,Trip charge,1,25.00,25.00
+2092,71436,Bed Bug Treatment,1,450.00,450.00
+2093,71437,General Pest - Quarterly,1,129.00,129.00
+2094,71438,General Pest - Quarterly,1,129.00,129.00
+2095,71439,General Pest - Quarterly,1,129.00,129.00
+2096,71439,Trip charge,1,25.00,25.00
+2097,71440,Mosquito Treatment,1,79.00,79.00
+2098,71441,General Pest - Quarterly,1,129.00,129.00
+2099,71442,Mosquito Treatment,1,79.00,79.00
+2100,71442,Trip charge,1,25.00,25.00
+2101,71443,General Pest - Quarterly,1,129.00,129.00
+2102,71444,Initial Service,1,199.00,199.00
+2103,71445,General Pest - Quarterly,1,129.00,129.00
+2104,71445,Materials,1,60.00,60.00
+2105,71446,Termite Inspection,1,95.00,95.00
+2106,71446,Materials,1,15.00,15.00
+2107,71447,Mosquito Treatment,1,79.00,79.00
+2108,71448,Mosquito Treatment,1,79.00,79.00
+2109,71449,General Pest - Quarterly,1,129.00,129.00
+2110,71450,Mosquito Treatment,1,79.00,79.00
+2111,71451,General Pest - Quarterly,1,129.00,129.00
+2112,71451,Trip charge,1,25.00,25.00
+2113,71452,General Pest - Quarterly,1,129.00,129.00
+2114,71453,Termite Inspection,1,95.00,95.00
+2115,71454,Initial Service,1,199.00,199.00
+2116,71454,Materials,1,35.00,35.00
+2117,71455,Bed Bug Treatment,1,450.00,450.00
+2118,71455,Materials,1,45.00,45.00
+2119,71456,General Pest - Quarterly,1,129.00,129.00
+2120,71457,Initial Service,1,199.00,199.00
+2121,71457,Trip charge,1,25.00,25.00
+2122,71458,Initial Service,1,199.00,199.00
+2123,71458,Trip charge,1,25.00,25.00
+2124,71459,General Pest - Quarterly,1,129.00,129.00
+2125,71460,General Pest - Quarterly,1,129.00,129.00
+2126,71460,Materials,1,25.00,25.00
+2127,71461,Mosquito Treatment,1,79.00,79.00
+2128,71461,Materials,1,25.00,25.00
+2129,71461,Trip charge,1,25.00,25.00
+2130,71462,Mosquito Treatment,1,79.00,79.00
+2131,71462,Materials,1,45.00,45.00
+2132,71463,General Pest - Quarterly,1,129.00,129.00
+2133,71464,Bed Bug Treatment,1,450.00,450.00
+2134,71464,Materials,1,15.00,15.00
+2135,71465,General Pest - Quarterly,1,129.00,129.00
+2136,71466,Initial Service,1,199.00,199.00
+2137,71467,General Pest - Quarterly,1,129.00,129.00
+2138,71467,Trip charge,1,25.00,25.00
+2139,71468,General Pest - Quarterly,1,129.00,129.00
+2140,71468,Trip charge,1,25.00,25.00
+2141,71469,Initial Service,1,199.00,199.00
+2142,71470,General Pest - Quarterly,1,129.00,129.00
+2143,71471,Mosquito Treatment,1,79.00,79.00
+2144,71472,Rodent Exclusion,1,349.00,349.00
+2145,71472,Materials,1,35.00,35.00
+2146,71473,General Pest - Quarterly,1,129.00,129.00
+2147,71474,General Pest - Quarterly,1,129.00,129.00
+2148,71474,Materials,1,15.00,15.00
+2149,71475,General Pest - Quarterly,1,129.00,129.00
+2150,71475,Materials,1,25.00,25.00
+2151,71476,Mosquito Treatment,1,79.00,79.00
+2152,71477,Initial Service,1,199.00,199.00
+2153,71478,Bed Bug Treatment,1,450.00,450.00
+2154,71479,Mosquito Treatment,1,79.00,79.00
+2155,71479,Materials,1,15.00,15.00
+2156,71480,General Pest - Quarterly,1,129.00,129.00
+2157,71480,Materials,1,60.00,60.00
+2158,71481,Rodent Exclusion,1,349.00,349.00
+2159,71481,Trip charge,1,25.00,25.00
+2160,71482,Termite Inspection,1,95.00,95.00
+2161,71482,Materials,1,45.00,45.00
+2162,71483,General Pest - Quarterly,1,129.00,129.00
+2163,71483,Materials,1,15.00,15.00
+2164,71484,Mosquito Treatment,1,79.00,79.00
+2165,71485,Rodent Exclusion,1,349.00,349.00
+2166,71485,Materials,1,60.00,60.00
+2167,71486,General Pest - Quarterly,1,129.00,129.00
+2168,71486,Materials,1,25.00,25.00
+2169,71487,General Pest - Quarterly,1,129.00,129.00
+2170,71487,Materials,1,60.00,60.00
+2171,71487,Trip charge,1,25.00,25.00
+2172,71488,Mosquito Treatment,1,79.00,79.00
+2173,71489,General Pest - Quarterly,1,129.00,129.00
+2174,71490,Rodent Exclusion,1,349.00,349.00
+2175,71491,Rodent Exclusion,1,349.00,349.00
+2176,71492,Rodent Exclusion,1,349.00,349.00
+2177,71493,Termite Inspection,1,95.00,95.00
+2178,71493,Materials,1,60.00,60.00
+2179,71493,Trip charge,1,25.00,25.00
+2180,71494,Initial Service,1,199.00,199.00
+2181,71494,Materials,1,45.00,45.00
+2182,71494,Trip charge,1,25.00,25.00
+2183,71495,General Pest - Quarterly,1,129.00,129.00
+2184,71495,Materials,1,35.00,35.00
+2185,71496,General Pest - Quarterly,1,129.00,129.00
+2186,71497,Termite Inspection,1,95.00,95.00
+2187,71498,Mosquito Treatment,1,79.00,79.00
+2188,71499,General Pest - Quarterly,1,129.00,129.00
+2189,71499,Trip charge,1,25.00,25.00
+2190,71500,Rodent Exclusion,1,349.00,349.00
+2191,71501,Initial Service,1,199.00,199.00
+2192,71501,Materials,1,35.00,35.00
+2193,71502,Initial Service,1,199.00,199.00
+2194,71503,General Pest - Quarterly,1,129.00,129.00
+2195,71504,Initial Service,1,199.00,199.00
+2196,71505,General Pest - Quarterly,1,129.00,129.00
+2197,71505,Materials,1,35.00,35.00
+2198,71506,Initial Service,1,199.00,199.00
+2199,71507,Initial Service,1,199.00,199.00
+2200,71507,Trip charge,1,25.00,25.00
+2201,71508,Termite Inspection,1,95.00,95.00
+2202,71509,General Pest - Quarterly,1,129.00,129.00
+2203,71509,Materials,1,25.00,25.00
+2204,71510,Termite Inspection,1,95.00,95.00
+2205,71511,Mosquito Treatment,1,79.00,79.00
+2206,71511,Materials,1,15.00,15.00
+2207,71512,General Pest - Quarterly,1,129.00,129.00
+2208,71513,Rodent Exclusion,1,349.00,349.00
+2209,71514,General Pest - Quarterly,1,129.00,129.00
+2210,71514,Materials,1,35.00,35.00
+2211,71515,General Pest - Quarterly,1,129.00,129.00
+2212,71515,Materials,1,15.00,15.00
+2213,71516,General Pest - Quarterly,1,129.00,129.00
+2214,71516,Materials,1,25.00,25.00
+2215,71517,Mosquito Treatment,1,79.00,79.00
+2216,71518,General Pest - Quarterly,1,129.00,129.00
+2217,71518,Materials,1,45.00,45.00
+2218,71518,Trip charge,1,25.00,25.00
+2219,71519,Termite Inspection,1,95.00,95.00
+2220,71520,General Pest - Quarterly,1,129.00,129.00
+2221,71521,General Pest - Quarterly,1,129.00,129.00
+2222,71521,Materials,1,45.00,45.00
+2223,71521,Trip charge,1,25.00,25.00
+2224,71522,Initial Service,1,199.00,199.00
+2225,71522,Trip charge,1,25.00,25.00
+2226,71523,Termite Inspection,1,95.00,95.00
+2227,71523,Materials,1,35.00,35.00
+2228,71523,Trip charge,1,25.00,25.00
+2229,71524,Bed Bug Treatment,1,450.00,450.00
+2230,71525,General Pest - Quarterly,1,129.00,129.00
+2231,71526,General Pest - Quarterly,1,129.00,129.00
+2232,71526,Materials,1,25.00,25.00
+2233,71527,Termite Inspection,1,95.00,95.00
+2234,71528,General Pest - Quarterly,1,129.00,129.00
+2235,71528,Materials,1,35.00,35.00
+2236,71529,General Pest - Quarterly,1,129.00,129.00
+2237,71530,General Pest - Quarterly,1,129.00,129.00
+2238,71531,Rodent Exclusion,1,349.00,349.00
+2239,71531,Materials,1,35.00,35.00
+2240,71532,Initial Service,1,199.00,199.00
+2241,71533,Initial Service,1,199.00,199.00
+2242,71533,Materials,1,15.00,15.00
+2243,71534,General Pest - Quarterly,1,129.00,129.00
+2244,71534,Materials,1,35.00,35.00
+2245,71535,General Pest - Quarterly,1,129.00,129.00
+2246,71535,Trip charge,1,25.00,25.00
+2247,71536,General Pest - Quarterly,1,129.00,129.00
+2248,71537,General Pest - Quarterly,1,129.00,129.00
+2249,71537,Materials,1,15.00,15.00
+2250,71538,General Pest - Quarterly,1,129.00,129.00
+2251,71539,Mosquito Treatment,1,79.00,79.00
+2252,71539,Materials,1,60.00,60.00
+2253,71540,General Pest - Quarterly,1,129.00,129.00
+2254,71540,Trip charge,1,25.00,25.00
+2255,71541,General Pest - Quarterly,1,129.00,129.00
+2256,71542,Initial Service,1,199.00,199.00
+2257,71543,Rodent Exclusion,1,349.00,349.00
+2258,71544,General Pest - Quarterly,1,129.00,129.00
+2259,71545,General Pest - Quarterly,1,129.00,129.00
+2260,71546,General Pest - Quarterly,1,129.00,129.00
+2261,71547,General Pest - Quarterly,1,129.00,129.00
+2262,71548,General Pest - Quarterly,1,129.00,129.00
+2263,71549,General Pest - Quarterly,1,129.00,129.00
+2264,71550,General Pest - Quarterly,1,129.00,129.00
+2265,71550,Trip charge,1,25.00,25.00
+2266,71551,Rodent Exclusion,1,349.00,349.00
+2267,71551,Materials,1,60.00,60.00
+2268,71552,Mosquito Treatment,1,79.00,79.00
+2269,71553,Initial Service,1,199.00,199.00
+2270,71554,Mosquito Treatment,1,79.00,79.00
+2271,71555,Bed Bug Treatment,1,450.00,450.00
+2272,71556,Rodent Exclusion,1,349.00,349.00
+2273,71557,General Pest - Quarterly,1,129.00,129.00
+2274,71558,Rodent Exclusion,1,349.00,349.00
+2275,71559,General Pest - Quarterly,1,129.00,129.00
+2276,71559,Materials,1,25.00,25.00
+2277,71560,Initial Service,1,199.00,199.00
+2278,71561,Initial Service,1,199.00,199.00
+2279,71562,Termite Inspection,1,95.00,95.00
+2280,71563,Termite Inspection,1,95.00,95.00
+2281,71563,Trip charge,1,25.00,25.00
+2282,71564,Mosquito Treatment,1,79.00,79.00
+2283,71565,General Pest - Quarterly,1,129.00,129.00
+2284,71566,Termite Inspection,1,95.00,95.00
+2285,71567,Bed Bug Treatment,1,450.00,450.00
+2286,71568,General Pest - Quarterly,1,129.00,129.00
+2287,71568,Materials,1,35.00,35.00
+2288,71569,General Pest - Quarterly,1,129.00,129.00
+2289,71570,Initial Service,1,199.00,199.00
+2290,71571,Termite Inspection,1,95.00,95.00
+2291,71571,Materials,1,60.00,60.00
+2292,71572,Initial Service,1,199.00,199.00
+2293,71572,Trip charge,1,25.00,25.00
+2294,71573,General Pest - Quarterly,1,129.00,129.00
+2295,71574,Mosquito Treatment,1,79.00,79.00
+2296,71575,Initial Service,1,199.00,199.00
+2297,71575,Materials,1,25.00,25.00
+2298,71576,Mosquito Treatment,1,79.00,79.00
+2299,71577,General Pest - Quarterly,1,129.00,129.00
+2300,71578,General Pest - Quarterly,1,129.00,129.00
+2301,71578,Materials,1,45.00,45.00
+2302,71579,Initial Service,1,199.00,199.00
+2303,71579,Trip charge,1,25.00,25.00
+2304,71580,Mosquito Treatment,1,79.00,79.00
+2305,71580,Trip charge,1,25.00,25.00
+2306,71581,General Pest - Quarterly,1,129.00,129.00
+2307,71582,Mosquito Treatment,1,79.00,79.00
+2308,71582,Trip charge,1,25.00,25.00
+2309,71583,Mosquito Treatment,1,79.00,79.00
+2310,71584,General Pest - Quarterly,1,129.00,129.00
+2311,71585,Initial Service,1,199.00,199.00
+2312,71585,Trip charge,1,25.00,25.00
+2313,71586,Termite Inspection,1,95.00,95.00
+2314,71587,General Pest - Quarterly,1,129.00,129.00
+2315,71588,General Pest - Quarterly,1,129.00,129.00
+2316,71589,Mosquito Treatment,1,79.00,79.00
+2317,71589,Materials,1,35.00,35.00
+2318,71590,General Pest - Quarterly,1,129.00,129.00
+2319,71590,Materials,1,45.00,45.00
+2320,71591,General Pest - Quarterly,1,129.00,129.00
+2321,71591,Materials,1,15.00,15.00
+2322,71591,Trip charge,1,25.00,25.00
+2323,71592,Termite Inspection,1,95.00,95.00
+2324,71593,General Pest - Quarterly,1,129.00,129.00
+2325,71593,Materials,1,45.00,45.00
+2326,71594,General Pest - Quarterly,1,129.00,129.00
+2327,71594,Materials,1,15.00,15.00
+2328,71595,Rodent Exclusion,1,349.00,349.00
+2329,71596,Bed Bug Treatment,1,450.00,450.00
+2330,71596,Trip charge,1,25.00,25.00
+2331,71597,Termite Inspection,1,95.00,95.00
+2332,71598,Rodent Exclusion,1,349.00,349.00
+2333,71599,General Pest - Quarterly,1,129.00,129.00
+2334,71599,Trip charge,1,25.00,25.00
+2335,71600,General Pest - Quarterly,1,129.00,129.00
+2336,71601,Bed Bug Treatment,1,450.00,450.00
+2337,71602,Initial Service,1,199.00,199.00
+2338,71603,General Pest - Quarterly,1,129.00,129.00
+2339,71603,Trip charge,1,25.00,25.00
+2340,71604,General Pest - Quarterly,1,129.00,129.00
+2341,71605,General Pest - Quarterly,1,129.00,129.00
+2342,71606,Mosquito Treatment,1,79.00,79.00
+2343,71606,Materials,1,60.00,60.00
+2344,71607,General Pest - Quarterly,1,129.00,129.00
+2345,71608,Initial Service,1,199.00,199.00
+2346,71608,Materials,1,35.00,35.00
+2347,71609,Termite Inspection,1,95.00,95.00
+2348,71610,Mosquito Treatment,1,79.00,79.00
+2349,71610,Materials,1,35.00,35.00
+2350,71611,Termite Inspection,1,95.00,95.00
+2351,71611,Materials,1,35.00,35.00
+2352,71612,General Pest - Quarterly,1,129.00,129.00
+2353,71613,Initial Service,1,199.00,199.00
+2354,71613,Trip charge,1,25.00,25.00
+2355,71614,Termite Inspection,1,95.00,95.00
+2356,71615,Initial Service,1,199.00,199.00
+2357,71616,Mosquito Treatment,1,79.00,79.00
+2358,71617,Bed Bug Treatment,1,450.00,450.00
+2359,71618,Initial Service,1,199.00,199.00
+2360,71619,Mosquito Treatment,1,79.00,79.00
+2361,71619,Materials,1,60.00,60.00
+2362,71620,General Pest - Quarterly,1,129.00,129.00
+2363,71621,Termite Inspection,1,95.00,95.00
+2364,71622,Initial Service,1,199.00,199.00
+2365,71623,General Pest - Quarterly,1,129.00,129.00
+2366,71623,Trip charge,1,25.00,25.00
+2367,71624,Termite Inspection,1,95.00,95.00
+2368,71624,Trip charge,1,25.00,25.00
+2369,71625,General Pest - Quarterly,1,129.00,129.00
+2370,71626,General Pest - Quarterly,1,129.00,129.00
+2371,71627,General Pest - Quarterly,1,129.00,129.00
+2372,71627,Materials,1,25.00,25.00
+2373,71628,General Pest - Quarterly,1,129.00,129.00
+2374,71628,Materials,1,45.00,45.00
+2375,71628,Trip charge,1,25.00,25.00
+2376,71629,General Pest - Quarterly,1,129.00,129.00
+2377,71630,Initial Service,1,199.00,199.00
+2378,71630,Materials,1,15.00,15.00
+2379,71631,Initial Service,1,199.00,199.00
+2380,71632,Termite Inspection,1,95.00,95.00
+2381,71633,General Pest - Quarterly,1,129.00,129.00
+2382,71633,Trip charge,1,25.00,25.00
+2383,71634,General Pest - Quarterly,1,129.00,129.00
+2384,71634,Trip charge,1,25.00,25.00
+2385,71635,Initial Service,1,199.00,199.00
+2386,71636,General Pest - Quarterly,1,129.00,129.00
+2387,71637,General Pest - Quarterly,1,129.00,129.00
+2388,71637,Trip charge,1,25.00,25.00
+2389,71638,Initial Service,1,199.00,199.00
+2390,71639,Termite Inspection,1,95.00,95.00
+2391,71640,General Pest - Quarterly,1,129.00,129.00
+2392,71641,General Pest - Quarterly,1,129.00,129.00
+2393,71642,General Pest - Quarterly,1,129.00,129.00
+2394,71642,Trip charge,1,25.00,25.00
+2395,71643,General Pest - Quarterly,1,129.00,129.00
+2396,71644,General Pest - Quarterly,1,129.00,129.00
+2397,71645,Termite Inspection,1,95.00,95.00
+2398,71645,Materials,1,25.00,25.00
+2399,71646,Mosquito Treatment,1,79.00,79.00
+2400,71646,Materials,1,60.00,60.00
+2401,71647,Initial Service,1,199.00,199.00
+2402,71647,Materials,1,25.00,25.00
+2403,71647,Trip charge,1,25.00,25.00
+2404,71648,Termite Inspection,1,95.00,95.00
+2405,71649,General Pest - Quarterly,1,129.00,129.00
+2406,71649,Trip charge,1,25.00,25.00
+2407,71650,General Pest - Quarterly,1,129.00,129.00
+2408,71651,General Pest - Quarterly,1,129.00,129.00
+2409,71652,General Pest - Quarterly,1,129.00,129.00
+2410,71652,Materials,1,25.00,25.00
+2411,71653,General Pest - Quarterly,1,129.00,129.00
+2412,71654,General Pest - Quarterly,1,129.00,129.00
+2413,71655,General Pest - Quarterly,1,129.00,129.00
+2414,71656,General Pest - Quarterly,1,129.00,129.00
+2415,71657,Initial Service,1,199.00,199.00
+2416,71657,Materials,1,15.00,15.00
+2417,71658,Mosquito Treatment,1,79.00,79.00
+2418,71659,Termite Inspection,1,95.00,95.00
+2419,71660,General Pest - Quarterly,1,129.00,129.00
+2420,71661,Bed Bug Treatment,1,450.00,450.00
+2421,71662,Bed Bug Treatment,1,450.00,450.00
+2422,71663,General Pest - Quarterly,1,129.00,129.00
+2423,71664,General Pest - Quarterly,1,129.00,129.00
+2424,71664,Trip charge,1,25.00,25.00
+2425,71665,General Pest - Quarterly,1,129.00,129.00
+2426,71666,Initial Service,1,199.00,199.00
+2427,71666,Trip charge,1,25.00,25.00
+2428,71667,Bed Bug Treatment,1,450.00,450.00
+2429,71668,General Pest - Quarterly,1,129.00,129.00
+2430,71669,General Pest - Quarterly,1,129.00,129.00
+2431,71670,Initial Service,1,199.00,199.00
+2432,71670,Materials,1,60.00,60.00
+2433,71671,Bed Bug Treatment,1,450.00,450.00
+2434,71672,Mosquito Treatment,1,79.00,79.00
+2435,71673,General Pest - Quarterly,1,129.00,129.00
+2436,71673,Materials,1,60.00,60.00
+2437,71674,General Pest - Quarterly,1,129.00,129.00
+2438,71675,General Pest - Quarterly,1,129.00,129.00
+2439,71676,General Pest - Quarterly,1,129.00,129.00
+2440,71677,General Pest - Quarterly,1,129.00,129.00
+2441,71678,General Pest - Quarterly,1,129.00,129.00
+2442,71679,Mosquito Treatment,1,79.00,79.00
+2443,71679,Materials,1,25.00,25.00
+2444,71680,Mosquito Treatment,1,79.00,79.00
+2445,71680,Materials,1,45.00,45.00
+2446,71681,General Pest - Quarterly,1,129.00,129.00
+2447,71681,Materials,1,15.00,15.00
+2448,71681,Trip charge,1,25.00,25.00
+2449,71682,General Pest - Quarterly,1,129.00,129.00
+2450,71683,Initial Service,1,199.00,199.00
+2451,71683,Materials,1,15.00,15.00
+2452,71684,Rodent Exclusion,1,349.00,349.00
+2453,71685,Initial Service,1,199.00,199.00
+2454,71685,Materials,1,60.00,60.00
+2455,71686,General Pest - Quarterly,1,129.00,129.00
+2456,71686,Materials,1,15.00,15.00
+2457,71687,General Pest - Quarterly,1,129.00,129.00
+2458,71687,Materials,1,60.00,60.00
+2459,71688,General Pest - Quarterly,1,129.00,129.00
+2460,71688,Trip charge,1,25.00,25.00
+2461,71689,Rodent Exclusion,1,349.00,349.00
+2462,71690,General Pest - Quarterly,1,129.00,129.00
+2463,71691,General Pest - Quarterly,1,129.00,129.00
+2464,71691,Materials,1,15.00,15.00
+2465,71691,Trip charge,1,25.00,25.00
+2466,71692,Rodent Exclusion,1,349.00,349.00
+2467,71693,Initial Service,1,199.00,199.00
+2468,71693,Materials,1,35.00,35.00
+2469,71694,Termite Inspection,1,95.00,95.00
+2470,71695,Rodent Exclusion,1,349.00,349.00
+2471,71696,General Pest - Quarterly,1,129.00,129.00
+2472,71697,General Pest - Quarterly,1,129.00,129.00
+2473,71698,Mosquito Treatment,1,79.00,79.00
+2474,71699,General Pest - Quarterly,1,129.00,129.00
+2475,71699,Materials,1,35.00,35.00
+2476,71700,Termite Inspection,1,95.00,95.00
+2477,71701,General Pest - Quarterly,1,129.00,129.00
+2478,71701,Trip charge,1,25.00,25.00
+2479,71702,Termite Inspection,1,95.00,95.00
+2480,71703,Mosquito Treatment,1,79.00,79.00
+2481,71703,Trip charge,1,25.00,25.00
+2482,71704,General Pest - Quarterly,1,129.00,129.00
+2483,71704,Trip charge,1,25.00,25.00
+2484,71705,Termite Inspection,1,95.00,95.00
+2485,71705,Trip charge,1,25.00,25.00
+2486,71706,General Pest - Quarterly,1,129.00,129.00
+2487,71707,General Pest - Quarterly,1,129.00,129.00
+2488,71708,General Pest - Quarterly,1,129.00,129.00
+2489,71709,Mosquito Treatment,1,79.00,79.00
+2490,71710,Initial Service,1,199.00,199.00
+2491,71710,Trip charge,1,25.00,25.00
+2492,71711,Termite Inspection,1,95.00,95.00
+2493,71712,General Pest - Quarterly,1,129.00,129.00
+2494,71712,Materials,1,35.00,35.00
+2495,71713,Mosquito Treatment,1,79.00,79.00
+2496,71714,General Pest - Quarterly,1,129.00,129.00
+2497,71714,Materials,1,15.00,15.00
+2498,71715,Termite Inspection,1,95.00,95.00
+2499,71715,Materials,1,15.00,15.00
+2500,71716,Mosquito Treatment,1,79.00,79.00
+2501,71717,Rodent Exclusion,1,349.00,349.00
+2502,71718,Rodent Exclusion,1,349.00,349.00
+2503,71718,Materials,1,25.00,25.00
+2504,71718,Trip charge,1,25.00,25.00
+2505,71719,General Pest - Quarterly,1,129.00,129.00
+2506,71719,Materials,1,45.00,45.00
+2507,71720,General Pest - Quarterly,1,129.00,129.00
+2508,71720,Trip charge,1,25.00,25.00
+2509,71721,General Pest - Quarterly,1,129.00,129.00
+2510,71722,Termite Inspection,1,95.00,95.00
+2511,71723,General Pest - Quarterly,1,129.00,129.00
+2512,71723,Trip charge,1,25.00,25.00
+2513,71724,Mosquito Treatment,1,79.00,79.00
+2514,71725,General Pest - Quarterly,1,129.00,129.00
+2515,71725,Materials,1,35.00,35.00
+2516,71726,General Pest - Quarterly,1,129.00,129.00
+2517,71727,General Pest - Quarterly,1,129.00,129.00
+2518,71728,Bed Bug Treatment,1,450.00,450.00
+2519,71728,Materials,1,60.00,60.00
+2520,71729,Mosquito Treatment,1,79.00,79.00
+2521,71730,Initial Service,1,199.00,199.00
+2522,71731,Mosquito Treatment,1,79.00,79.00
+2523,71731,Trip charge,1,25.00,25.00
+2524,71732,Mosquito Treatment,1,79.00,79.00
+2525,71733,General Pest - Quarterly,1,129.00,129.00
+2526,71734,General Pest - Quarterly,1,129.00,129.00
+2527,71735,General Pest - Quarterly,1,129.00,129.00
+2528,71735,Materials,1,35.00,35.00
+2529,71735,Trip charge,1,25.00,25.00
+2530,71736,General Pest - Quarterly,1,129.00,129.00
+2531,71736,Materials,1,45.00,45.00
+2532,71737,General Pest - Quarterly,1,129.00,129.00
+2533,71737,Materials,1,35.00,35.00
+2534,71738,General Pest - Quarterly,1,129.00,129.00
+2535,71739,Initial Service,1,199.00,199.00
+2536,71740,General Pest - Quarterly,1,129.00,129.00
+2537,71741,General Pest - Quarterly,1,129.00,129.00
+2538,71742,Termite Inspection,1,95.00,95.00
+2539,71742,Materials,1,25.00,25.00
+2540,71743,Bed Bug Treatment,1,450.00,450.00
+2541,71744,Termite Inspection,1,95.00,95.00
+2542,71745,Mosquito Treatment,1,79.00,79.00
+2543,71746,General Pest - Quarterly,1,129.00,129.00
+2544,71747,General Pest - Quarterly,1,129.00,129.00
+2545,71748,General Pest - Quarterly,1,129.00,129.00
+2546,71749,General Pest - Quarterly,1,129.00,129.00
+2547,71750,General Pest - Quarterly,1,129.00,129.00
+2548,71751,General Pest - Quarterly,1,129.00,129.00
+2549,71752,Mosquito Treatment,1,79.00,79.00
+2550,71753,Mosquito Treatment,1,79.00,79.00
+2551,71753,Materials,1,60.00,60.00
+2552,71754,Bed Bug Treatment,1,450.00,450.00
+2553,71755,General Pest - Quarterly,1,129.00,129.00
+2554,71756,Termite Inspection,1,95.00,95.00
+2555,71757,Bed Bug Treatment,1,450.00,450.00
+2556,71758,Termite Inspection,1,95.00,95.00
+2557,71759,General Pest - Quarterly,1,129.00,129.00
+2558,71759,Materials,1,15.00,15.00
+2559,71759,Trip charge,1,25.00,25.00
+2560,71760,Termite Inspection,1,95.00,95.00
+2561,71761,General Pest - Quarterly,1,129.00,129.00
+2562,71762,General Pest - Quarterly,1,129.00,129.00
+2563,71763,General Pest - Quarterly,1,129.00,129.00
+2564,71764,General Pest - Quarterly,1,129.00,129.00
+2565,71765,General Pest - Quarterly,1,129.00,129.00
+2566,71765,Materials,1,60.00,60.00
+2567,71765,Trip charge,1,25.00,25.00
+2568,71766,General Pest - Quarterly,1,129.00,129.00
+2569,71767,General Pest - Quarterly,1,129.00,129.00
+2570,71767,Materials,1,60.00,60.00
+2571,71768,Termite Inspection,1,95.00,95.00
+2572,71768,Materials,1,25.00,25.00
+2573,71769,Rodent Exclusion,1,349.00,349.00
+2574,71769,Materials,1,45.00,45.00
+2575,71769,Trip charge,1,25.00,25.00
+2576,71770,Initial Service,1,199.00,199.00
+2577,71771,General Pest - Quarterly,1,129.00,129.00
+2578,71771,Materials,1,35.00,35.00
+2579,71772,Initial Service,1,199.00,199.00
+2580,71773,Initial Service,1,199.00,199.00
+2581,71774,General Pest - Quarterly,1,129.00,129.00
+2582,71775,General Pest - Quarterly,1,129.00,129.00
+2583,71775,Materials,1,35.00,35.00
+2584,71776,General Pest - Quarterly,1,129.00,129.00
+2585,71776,Materials,1,15.00,15.00
+2586,71777,General Pest - Quarterly,1,129.00,129.00
+2587,71778,Mosquito Treatment,1,79.00,79.00
+2588,71778,Materials,1,15.00,15.00
+2589,71779,Bed Bug Treatment,1,450.00,450.00
+2590,71779,Materials,1,45.00,45.00
+2591,71780,Initial Service,1,199.00,199.00
+2592,71781,General Pest - Quarterly,1,129.00,129.00
+2593,71782,General Pest - Quarterly,1,129.00,129.00
+2594,71783,Mosquito Treatment,1,79.00,79.00
+2595,71784,General Pest - Quarterly,1,129.00,129.00
+2596,71784,Trip charge,1,25.00,25.00
+2597,71785,General Pest - Quarterly,1,129.00,129.00
+2598,71786,General Pest - Quarterly,1,129.00,129.00
+2599,71787,Initial Service,1,199.00,199.00
+2600,71788,General Pest - Quarterly,1,129.00,129.00
+2601,71789,Mosquito Treatment,1,79.00,79.00
+2602,71789,Materials,1,60.00,60.00
+2603,71790,General Pest - Quarterly,1,129.00,129.00
+2604,71790,Materials,1,25.00,25.00
+2605,71791,Mosquito Treatment,1,79.00,79.00
+2606,71791,Materials,1,15.00,15.00
+2607,71792,Initial Service,1,199.00,199.00
+2608,71793,General Pest - Quarterly,1,129.00,129.00
+2609,71793,Materials,1,15.00,15.00
+2610,71794,General Pest - Quarterly,1,129.00,129.00
+2611,71794,Materials,1,35.00,35.00
+2612,71795,General Pest - Quarterly,1,129.00,129.00
+2613,71796,Bed Bug Treatment,1,450.00,450.00
+2614,71797,Termite Inspection,1,95.00,95.00
+2615,71797,Materials,1,15.00,15.00
+2616,71798,Mosquito Treatment,1,79.00,79.00
+2617,71799,General Pest - Quarterly,1,129.00,129.00
+2618,71800,Termite Inspection,1,95.00,95.00
+2619,71801,Mosquito Treatment,1,79.00,79.00
+2620,71802,General Pest - Quarterly,1,129.00,129.00
+2621,71802,Materials,1,60.00,60.00
+2622,71803,General Pest - Quarterly,1,129.00,129.00
+2623,71804,General Pest - Quarterly,1,129.00,129.00
+2624,71805,General Pest - Quarterly,1,129.00,129.00
+2625,71806,Termite Inspection,1,95.00,95.00
+2626,71807,General Pest - Quarterly,1,129.00,129.00
+2627,71808,General Pest - Quarterly,1,129.00,129.00
+2628,71809,Termite Inspection,1,95.00,95.00
+2629,71809,Materials,1,25.00,25.00
+2630,71809,Trip charge,1,25.00,25.00
+2631,71810,Initial Service,1,199.00,199.00
+2632,71811,General Pest - Quarterly,1,129.00,129.00
+2633,71812,Termite Inspection,1,95.00,95.00
+2634,71812,Materials,1,35.00,35.00
+2635,71813,General Pest - Quarterly,1,129.00,129.00
+2636,71813,Materials,1,15.00,15.00
+2637,71814,General Pest - Quarterly,1,129.00,129.00
+2638,71814,Trip charge,1,25.00,25.00
+2639,71815,General Pest - Quarterly,1,129.00,129.00
+2640,71816,Termite Inspection,1,95.00,95.00
+2641,71816,Materials,1,60.00,60.00
+2642,71817,General Pest - Quarterly,1,129.00,129.00
+2643,71818,General Pest - Quarterly,1,129.00,129.00
+2644,71819,General Pest - Quarterly,1,129.00,129.00
+2645,71820,General Pest - Quarterly,1,129.00,129.00
+2646,71821,Mosquito Treatment,1,79.00,79.00
+2647,71822,General Pest - Quarterly,1,129.00,129.00
+2648,71823,General Pest - Quarterly,1,129.00,129.00
+2649,71823,Materials,1,35.00,35.00
+2650,71824,General Pest - Quarterly,1,129.00,129.00
+2651,71825,General Pest - Quarterly,1,129.00,129.00
+2652,71825,Materials,1,45.00,45.00
+2653,71826,General Pest - Quarterly,1,129.00,129.00
+2654,71826,Trip charge,1,25.00,25.00
+2655,71827,General Pest - Quarterly,1,129.00,129.00
+2656,71828,General Pest - Quarterly,1,129.00,129.00
+2657,71829,Termite Inspection,1,95.00,95.00
+2658,71830,Mosquito Treatment,1,79.00,79.00
+2659,71830,Materials,1,35.00,35.00
+2660,71830,Trip charge,1,25.00,25.00
+2661,71831,General Pest - Quarterly,1,129.00,129.00
+2662,71832,General Pest - Quarterly,1,129.00,129.00
+2663,71833,Termite Inspection,1,95.00,95.00
+2664,71834,Mosquito Treatment,1,79.00,79.00
+2665,71834,Trip charge,1,25.00,25.00
+2666,71835,Termite Inspection,1,95.00,95.00
+2667,71835,Materials,1,35.00,35.00
+2668,71836,General Pest - Quarterly,1,129.00,129.00
+2669,71836,Trip charge,1,25.00,25.00
+2670,71837,General Pest - Quarterly,1,129.00,129.00
+2671,71838,General Pest - Quarterly,1,129.00,129.00
+2672,71839,Rodent Exclusion,1,349.00,349.00
+2673,71840,General Pest - Quarterly,1,129.00,129.00
+2674,71841,General Pest - Quarterly,1,129.00,129.00
+2675,71842,General Pest - Quarterly,1,129.00,129.00
+2676,71843,Termite Inspection,1,95.00,95.00
+2677,71844,General Pest - Quarterly,1,129.00,129.00
+2678,71845,General Pest - Quarterly,1,129.00,129.00
+2679,71846,Bed Bug Treatment,1,450.00,450.00
+2680,71846,Trip charge,1,25.00,25.00
+2681,71847,Mosquito Treatment,1,79.00,79.00
+2682,71847,Materials,1,25.00,25.00
+2683,71847,Trip charge,1,25.00,25.00
+2684,71848,Mosquito Treatment,1,79.00,79.00
+2685,71849,Bed Bug Treatment,1,450.00,450.00
+2686,71849,Trip charge,1,25.00,25.00
+2687,71850,General Pest - Quarterly,1,129.00,129.00
+2688,71850,Materials,1,45.00,45.00
+2689,71851,General Pest - Quarterly,1,129.00,129.00
+2690,71852,Initial Service,1,199.00,199.00
+2691,71852,Trip charge,1,25.00,25.00
+2692,71853,Bed Bug Treatment,1,450.00,450.00
+2693,71854,Rodent Exclusion,1,349.00,349.00
+2694,71854,Materials,1,25.00,25.00
+2695,71854,Trip charge,1,25.00,25.00
+2696,71855,Bed Bug Treatment,1,450.00,450.00
+2697,71855,Materials,1,15.00,15.00
+2698,71855,Trip charge,1,25.00,25.00
+2699,71856,Rodent Exclusion,1,349.00,349.00
+2700,71856,Trip charge,1,25.00,25.00
+2701,71857,Termite Inspection,1,95.00,95.00
+2702,71858,General Pest - Quarterly,1,129.00,129.00
+2703,71859,General Pest - Quarterly,1,129.00,129.00
+2704,71859,Materials,1,60.00,60.00
+2705,71860,General Pest - Quarterly,1,129.00,129.00
+2706,71861,Mosquito Treatment,1,79.00,79.00
+2707,71862,General Pest - Quarterly,1,129.00,129.00
+2708,71863,General Pest - Quarterly,1,129.00,129.00
+2709,71864,General Pest - Quarterly,1,129.00,129.00
+2710,71865,Initial Service,1,199.00,199.00
+2711,71865,Trip charge,1,25.00,25.00
+2712,71866,Initial Service,1,199.00,199.00
+2713,71867,General Pest - Quarterly,1,129.00,129.00
+2714,71868,Termite Inspection,1,95.00,95.00
+2715,71869,General Pest - Quarterly,1,129.00,129.00
+2716,71869,Materials,1,60.00,60.00
+2717,71869,Trip charge,1,25.00,25.00
+2718,71870,Termite Inspection,1,95.00,95.00
+2719,71870,Materials,1,45.00,45.00
+2720,71871,General Pest - Quarterly,1,129.00,129.00
+2721,71872,General Pest - Quarterly,1,129.00,129.00
+2722,71873,Termite Inspection,1,95.00,95.00
+2723,71874,General Pest - Quarterly,1,129.00,129.00
+2724,71874,Materials,1,25.00,25.00
+2725,71875,Mosquito Treatment,1,79.00,79.00
+2726,71876,General Pest - Quarterly,1,129.00,129.00
+2727,71876,Materials,1,60.00,60.00
+2728,71877,Mosquito Treatment,1,79.00,79.00
+2729,71877,Materials,1,25.00,25.00
+2730,71878,Initial Service,1,199.00,199.00
+2731,71879,Mosquito Treatment,1,79.00,79.00
+2732,71879,Trip charge,1,25.00,25.00
+2733,71880,General Pest - Quarterly,1,129.00,129.00
+2734,71881,Mosquito Treatment,1,79.00,79.00
+2735,71882,General Pest - Quarterly,1,129.00,129.00
+2736,71883,Mosquito Treatment,1,79.00,79.00
+2737,71884,General Pest - Quarterly,1,129.00,129.00
+2738,71885,General Pest - Quarterly,1,129.00,129.00
+2739,71885,Materials,1,45.00,45.00
+2740,71886,Bed Bug Treatment,1,450.00,450.00
+2741,71886,Materials,1,45.00,45.00
+2742,71887,Rodent Exclusion,1,349.00,349.00
+2743,71888,General Pest - Quarterly,1,129.00,129.00
+2744,71889,General Pest - Quarterly,1,129.00,129.00
+2745,71890,Termite Inspection,1,95.00,95.00
+2746,71890,Trip charge,1,25.00,25.00
+2747,71891,Mosquito Treatment,1,79.00,79.00
+2748,71892,General Pest - Quarterly,1,129.00,129.00
+2749,71893,General Pest - Quarterly,1,129.00,129.00
+2750,71893,Materials,1,25.00,25.00
+2751,71894,General Pest - Quarterly,1,129.00,129.00
+2752,71894,Materials,1,35.00,35.00
+2753,71895,Mosquito Treatment,1,79.00,79.00
+2754,71896,Mosquito Treatment,1,79.00,79.00
+2755,71896,Materials,1,35.00,35.00
+2756,71896,Trip charge,1,25.00,25.00
+2757,71897,Mosquito Treatment,1,79.00,79.00
+2758,71897,Materials,1,35.00,35.00
+2759,71898,Mosquito Treatment,1,79.00,79.00
+2760,71898,Materials,1,45.00,45.00
+2761,71899,General Pest - Quarterly,1,129.00,129.00
+2762,71900,Termite Inspection,1,95.00,95.00
+2763,71901,General Pest - Quarterly,1,129.00,129.00
+2764,71901,Materials,1,45.00,45.00
+2765,71902,General Pest - Quarterly,1,129.00,129.00
+2766,71903,Rodent Exclusion,1,349.00,349.00
+2767,71904,Initial Service,1,199.00,199.00
+2768,71905,General Pest - Quarterly,1,129.00,129.00
+2769,71905,Materials,1,60.00,60.00
+2770,71906,General Pest - Quarterly,1,129.00,129.00
+2771,71907,General Pest - Quarterly,1,129.00,129.00
+2772,71908,General Pest - Quarterly,1,129.00,129.00
+2773,71908,Materials,1,60.00,60.00
+2774,71909,Initial Service,1,199.00,199.00
+2775,71909,Materials,1,35.00,35.00
+2776,71910,Termite Inspection,1,95.00,95.00
+2777,71910,Materials,1,35.00,35.00
+2778,71911,General Pest - Quarterly,1,129.00,129.00
+2779,71911,Trip charge,1,25.00,25.00
+2780,71912,Initial Service,1,199.00,199.00
+2781,71913,General Pest - Quarterly,1,129.00,129.00
+2782,71914,Initial Service,1,199.00,199.00
+2783,71914,Materials,1,35.00,35.00
+2784,71915,Rodent Exclusion,1,349.00,349.00
+2785,71915,Trip charge,1,25.00,25.00
+2786,71916,General Pest - Quarterly,1,129.00,129.00
+2787,71917,General Pest - Quarterly,1,129.00,129.00
+2788,71917,Materials,1,25.00,25.00
+2789,71918,Mosquito Treatment,1,79.00,79.00
+2790,71919,General Pest - Quarterly,1,129.00,129.00
+2791,71919,Trip charge,1,25.00,25.00
+2792,71920,Termite Inspection,1,95.00,95.00
+2793,71920,Materials,1,60.00,60.00
+2794,71921,Bed Bug Treatment,1,450.00,450.00
+2795,71921,Materials,1,35.00,35.00
+2796,71922,General Pest - Quarterly,1,129.00,129.00
+2797,71922,Materials,1,15.00,15.00
+2798,71923,Termite Inspection,1,95.00,95.00
+2799,71923,Materials,1,15.00,15.00
+2800,71924,General Pest - Quarterly,1,129.00,129.00
+2801,71925,General Pest - Quarterly,1,129.00,129.00
+2802,71925,Materials,1,25.00,25.00
+2803,71926,General Pest - Quarterly,1,129.00,129.00
+2804,71926,Materials,1,15.00,15.00
+2805,71927,Rodent Exclusion,1,349.00,349.00
+2806,71928,General Pest - Quarterly,1,129.00,129.00
+2807,71929,Rodent Exclusion,1,349.00,349.00
+2808,71930,General Pest - Quarterly,1,129.00,129.00
+2809,71931,Initial Service,1,199.00,199.00
+2810,71932,Rodent Exclusion,1,349.00,349.00
+2811,71933,Bed Bug Treatment,1,450.00,450.00
+2812,71934,General Pest - Quarterly,1,129.00,129.00
+2813,71934,Materials,1,35.00,35.00
+2814,71935,General Pest - Quarterly,1,129.00,129.00
+2815,71936,Termite Inspection,1,95.00,95.00
+2816,71936,Trip charge,1,25.00,25.00
+2817,71937,Rodent Exclusion,1,349.00,349.00
+2818,71938,General Pest - Quarterly,1,129.00,129.00
+2819,71939,General Pest - Quarterly,1,129.00,129.00
+2820,71940,Bed Bug Treatment,1,450.00,450.00
+2821,71941,Rodent Exclusion,1,349.00,349.00
+2822,71941,Trip charge,1,25.00,25.00
+2823,71942,General Pest - Quarterly,1,129.00,129.00
+2824,71943,General Pest - Quarterly,1,129.00,129.00
+2825,71944,Termite Inspection,1,95.00,95.00
+2826,71945,Mosquito Treatment,1,79.00,79.00
+2827,71945,Materials,1,25.00,25.00
+2828,71946,Mosquito Treatment,1,79.00,79.00
+2829,71946,Materials,1,35.00,35.00
+2830,71947,Mosquito Treatment,1,79.00,79.00
+2831,71948,General Pest - Quarterly,1,129.00,129.00
+2832,71949,General Pest - Quarterly,1,129.00,129.00
+2833,71950,Termite Inspection,1,95.00,95.00
+2834,71951,Initial Service,1,199.00,199.00
+2835,71952,Termite Inspection,1,95.00,95.00
+2836,71953,Mosquito Treatment,1,79.00,79.00
+2837,71953,Materials,1,25.00,25.00
+2838,71954,General Pest - Quarterly,1,129.00,129.00
+2839,71954,Materials,1,15.00,15.00
+2840,71954,Trip charge,1,25.00,25.00
+2841,71955,General Pest - Quarterly,1,129.00,129.00
+2842,71956,General Pest - Quarterly,1,129.00,129.00
+2843,71957,General Pest - Quarterly,1,129.00,129.00
+2844,71958,General Pest - Quarterly,1,129.00,129.00
+2845,71959,Mosquito Treatment,1,79.00,79.00
+2846,71960,General Pest - Quarterly,1,129.00,129.00
+2847,71961,Mosquito Treatment,1,79.00,79.00
+2848,71961,Trip charge,1,25.00,25.00
+2849,71962,Bed Bug Treatment,1,450.00,450.00
+2850,71963,General Pest - Quarterly,1,129.00,129.00
+2851,71964,General Pest - Quarterly,1,129.00,129.00
+2852,71964,Materials,1,35.00,35.00
+2853,71965,Termite Inspection,1,95.00,95.00
+2854,71965,Materials,1,45.00,45.00
+2855,71966,Termite Inspection,1,95.00,95.00
+2856,71967,General Pest - Quarterly,1,129.00,129.00
+2857,71967,Materials,1,15.00,15.00
+2858,71968,Mosquito Treatment,1,79.00,79.00
+2859,71968,Materials,1,15.00,15.00
