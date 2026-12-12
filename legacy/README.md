@@ -51,4 +51,11 @@ Two ways to fix it:
 
 `usp_daily_route_v2` does the second one and also shows the local time on the sheet. For San Diego on 15 December, the old version lists 3 jobs and the fixed one 4.
 
-One thing the fix still doesn't handle: fixed offsets ignore daylight saving time. With real time zone tables loaded, MySQL's `CONVERT_TZ()` or SQL Server's `AT TIME ZONE 'Pacific Standard Time'` would handle it. I noted that in the developer bug report instead of pretending the offset table is enough.
+My first version of the fix used a fixed offset per office (-8 for San Diego and so on). That is only right in winter. San Diego and Dallas move their clocks forward in March, so from March to November San Diego is 7 hours behind UTC, not 8, and the route window was off by an hour for half the year. Phoenix is the exception: Arizona doesn't change its clocks.
+
+So each office now has a named time zone, and both ends of the day are converted separately:
+
+- MySQL: `CONVERT_TZ()` with `America/Los_Angeles`, `America/Chicago` and `America/Phoenix`. MySQL on Windows has no time zone data by default, so `legacy/mysql_time_zones.sql` loads just these zones (made with `mysql_tzinfo_to_sql`). Without it the procedure stops with a clear error instead of quietly returning nothing.
+- SQL Server: `AT TIME ZONE` with the Windows names `Pacific Standard Time`, `Central Standard Time` and `US Mountain Standard Time` (the Arizona one, no daylight saving).
+
+Converting both ends also gets the change-over days right: on 1 November 2026, when the clocks go back, the Dallas route day is 25 hours long. Three tests check this: San Diego midnight is 07:00 UTC in July and 08:00 in December, Phoenix midnight is 07:00 UTC all year, and the 1 November day is 25 hours.

@@ -31,7 +31,7 @@ The totals match the DuckDB version of the casebook exactly: 254 logged changes 
 [`legacy/README.md`](legacy/README.md) walks through two procedures as I found them:
 
 - **`usp_apply_payment`** works out what the customer had already paid *before* saving the new payment, then compares with `>` instead of `>=`. A customer who pays exactly what they owe is left with an open invoice and gets a late notice. It also lets a double click save the same payment twice.
-- **`usp_daily_route`** filters on the UTC date of the appointment, so evening jobs in San Diego land on the next day's route sheet.
+- **`usp_daily_route`** filters on the UTC date of the appointment, so evening jobs in San Diego land on the next day's route sheet. My first fix used a fixed UTC offset per office, which breaks when the clocks change, so the final version uses named time zones and handles daylight saving.
 
 Both have a fixed `_v2` version, and the tests reproduce each bug before checking the fix.
 
@@ -43,8 +43,9 @@ Both have a fixed `_v2` version, and the tests reproduce each bug before checkin
 - each fix leaves no problem behind
 - a second run changes nothing
 - the legacy bugs happen and the `_v2` versions fix them
+- the route window follows daylight saving (San Diego and Dallas change clocks, Phoenix doesn't)
 
-Result on MySQL 8.0, 16 of 16 (SQL Server gives the same table):
+Result on MySQL 8.0 and 8.4, 19 of 19:
 
 ```
 | dry runs change nothing                                         | PASS | 0 log rows            |
@@ -63,9 +64,12 @@ Result on MySQL 8.0, 16 of 16 (SQL Server gives the same table):
 | legacy: a double click saves a second payment (bug reproduced)  | PASS | 2 payments            |
 | fixed: full payment closes the invoice                          | PASS | invoice 70067 is paid |
 | UTC-date and local-date filters give different San Diego routes | PASS | 3 vs 4 jobs           |
+| San Diego midnight is 07:00 UTC in July, 08:00 UTC in December  | PASS | 07:00 / 08:00         |
+| Phoenix midnight is 07:00 UTC all year                          | PASS | 07:00 / 07:00         |
+| route day when the clocks go back (1 Nov 2026) is 25 hours      | PASS | 25 hours              |
 ```
 
-`tests/tests_sqlserver.sql` is the same suite in T-SQL. I ran it on SQL Server Express on my Windows PC with `tests\run_sqlserver.bat`, and every test passed there too. `tests/check_tsql.py` also parses every statement in the SQL Server scripts with a T-SQL grammar, which catches syntax mistakes before you even open a server.
+`tests/tests_sqlserver.sql` is the same suite in T-SQL. I ran the first 16 tests on SQL Server Express on my Windows PC with `tests\run_sqlserver.bat`, and they all passed there too. The three daylight-saving tests are new and still need a run on SQL Server. `tests/check_tsql.py` also parses every statement in the SQL Server scripts with a T-SQL grammar, which catches syntax mistakes before you even open a server.
 
 ## MySQL vs SQL Server
 
@@ -79,6 +83,7 @@ Writing everything twice turned up a few traps. The biggest: in SQL Server, `'Th
 mysql -u root -p < mysql/01_schema.sql
 mysql -u root -p < mysql/02_seed.sql
 mysql -u root -p < mysql/03_procedures.sql
+mysql -u root -p < legacy/mysql_time_zones.sql
 mysql -u root -p < legacy/mysql_legacy.sql
 mysql -u root -p --table < tests/tests_mysql.sql
 ```

@@ -13,7 +13,7 @@ from sqlglot.errors import ParseError
 
 CONTROL = re.compile(r"^\s*(BEGIN TRY|END TRY|BEGIN CATCH|END CATCH|BEGIN|END|ELSE|AS|SET NOCOUNT ON|SET XACT_ABORT ON|"
                      r"IF @@TRANCOUNT.*|THROW.*|BEGIN TRANSACTION|COMMIT TRANSACTION|ROLLBACK TRANSACTION|"
-                     r"CREATE OR ALTER PROCEDURE.*|@\w+ [A-Z]+(\(\d+(,\d+)?\))?,?|IF @dry_run = 1|IF @rate IS NULL|"
+                     r"CREATE OR ALTER PROCEDURE.*|CREATE OR ALTER FUNCTION.*|RETURNS \w+(\(\d+\))?|@\w+ [A-Z]+(\(\d+(,\d+)?\))?,?|IF @dry_run = 1|IF @rate IS NULL|"
                      r"END;)\s*$", re.I)
 
 failed = 0
@@ -41,6 +41,8 @@ for path in sys.argv[1:]:
                         break
             elif s.upper().startswith("IF "):
                 parts = [s.split("\n", 1)[1] if "\n" in s else ""]   # drop the condition line
+            elif s.upper().startswith("RETURN "):
+                parts = ["SELECT " + s[len("RETURN "):]]   # check the returned expression
             else:
                 parts = [s]
             for part in parts:

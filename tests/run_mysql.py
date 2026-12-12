@@ -5,7 +5,7 @@ import subprocess
 import sys
 
 FILES = ["mysql/01_schema.sql", "mysql/02_seed.sql", "mysql/03_procedures.sql",
-         "legacy/mysql_legacy.sql", "tests/tests_mysql.sql"]
+         "legacy/mysql_time_zones.sql", "legacy/mysql_legacy.sql", "tests/tests_mysql.sql"]
 opts = sys.argv[1:] or ["-uroot"]
 
 output = ""

@@ -25,25 +25,49 @@ END;
 GO
 
 -- FIXED: convert the local route date to a UTC range, then filter the raw column.
+-- The first version used a fixed UTC offset per office, which is wrong for half the year
+-- (San Diego and Dallas change their clocks, Phoenix does not). Each office now has a
+-- Windows time zone name and AT TIME ZONE does the conversion, daylight saving included.
+IF COL_LENGTH('dbo.branches', 'time_zone') IS NULL
+    ALTER TABLE dbo.branches ADD time_zone VARCHAR(40) NULL;
+GO
+UPDATE dbo.branches SET time_zone = CASE branch_id
+    WHEN 1 THEN 'US Mountain Standard Time'   -- Phoenix, no daylight saving
+    WHEN 2 THEN 'Central Standard Time'       -- Dallas
+    WHEN 3 THEN 'Pacific Standard Time' END;  -- San Diego
+GO
+
+-- local date and time at an office -> UTC
+CREATE OR ALTER FUNCTION dbo.fn_local_to_utc (@branch_id INT, @local DATETIME2(0))
+RETURNS DATETIME2(0)
+AS
+BEGIN
+    DECLARE @tz VARCHAR(40) = (SELECT time_zone FROM dbo.branches WHERE branch_id = @branch_id);
+    RETURN CAST((@local AT TIME ZONE @tz) AT TIME ZONE 'UTC' AS DATETIME2(0));
+END;
+GO
+
+-- Both ends of the day are converted separately, so the day the clocks change is
+-- 23 or 25 hours long.
 CREATE OR ALTER PROCEDURE dbo.usp_daily_route_v2
     @branch_id INT,
     @route_date DATE
 AS
 BEGIN
     SET NOCOUNT ON;
-    DECLARE @offset INT;
+    DECLARE @tz VARCHAR(40);
     DECLARE @from_utc DATETIME2(0);
     DECLARE @to_utc DATETIME2(0);
 
-    SELECT @offset = utc_offset_hours FROM branches WHERE branch_id = @branch_id;
-    IF @offset IS NULL
-        THROW 50001, 'Unknown branch_id', 1;
+    SELECT @tz = time_zone FROM dbo.branches WHERE branch_id = @branch_id;
+    IF @tz IS NULL
+        THROW 50001, 'Unknown branch_id or branch has no time zone', 1;
 
-    SET @from_utc = DATEADD(HOUR, -@offset, CAST(@route_date AS DATETIME2(0)));
-    SET @to_utc   = DATEADD(DAY, 1, @from_utc);
+    SET @from_utc = dbo.fn_local_to_utc(@branch_id, CAST(@route_date AS DATETIME2(0)));
+    SET @to_utc   = dbo.fn_local_to_utc(@branch_id, CAST(DATEADD(DAY, 1, @route_date) AS DATETIME2(0)));
 
     SELECT a.appointment_id, t.tech_name, c.first_name, c.last_name, s.service_name,
-           DATEADD(HOUR, @offset, a.scheduled_at_utc) AS local_time
+           CAST((a.scheduled_at_utc AT TIME ZONE 'UTC') AT TIME ZONE @tz AS DATETIME2(0)) AS local_time
     FROM appointments a
     JOIN customers c     ON c.customer_id = a.customer_id
     JOIN technicians t   ON t.tech_id = a.tech_id

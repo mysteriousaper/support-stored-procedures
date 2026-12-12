@@ -143,4 +143,22 @@ FROM (SELECT
          WHERE c.branch_id = 3 AND a.scheduled_at_utc >= '2026-12-15 08:00:00'
            AND a.scheduled_at_utc < '2026-12-16 08:00:00' AND a.status <> 'cancelled') AS fixed_jobs) x;
 
+-- 6. Daylight saving: the same local midnight is a different UTC hour in summer and
+--    winter for San Diego, but not for Phoenix (Arizona doesn't change its clocks)
+INSERT INTO test_results (test, result, detail)
+SELECT 'San Diego midnight is 07:00 UTC in July, 08:00 UTC in December',
+       IF(s = '2026-07-15 07:00:00' AND w = '2026-12-15 08:00:00', 'PASS', 'FAIL'), CONCAT(s, ' / ', w)
+FROM (SELECT fn_local_to_utc(3, '2026-07-15 00:00:00') AS s, fn_local_to_utc(3, '2026-12-15 00:00:00') AS w) x;
+
+INSERT INTO test_results (test, result, detail)
+SELECT 'Phoenix midnight is 07:00 UTC all year',
+       IF(s = '2026-07-15 07:00:00' AND w = '2026-12-15 07:00:00', 'PASS', 'FAIL'), CONCAT(s, ' / ', w)
+FROM (SELECT fn_local_to_utc(1, '2026-07-15 00:00:00') AS s, fn_local_to_utc(1, '2026-12-15 00:00:00') AS w) x;
+
+INSERT INTO test_results (test, result, detail)
+SELECT 'route day when the clocks go back (1 Nov 2026) is 25 hours in Dallas',
+       IF(h = 25, 'PASS', 'FAIL'), CONCAT(h, ' hours')
+FROM (SELECT TIMESTAMPDIFF(HOUR, fn_local_to_utc(2, '2026-11-01 00:00:00'),
+                                 fn_local_to_utc(2, '2026-11-02 00:00:00')) AS h) x;
+
 SELECT test_no, test, result, detail FROM test_results ORDER BY test_no;

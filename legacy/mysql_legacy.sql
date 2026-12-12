@@ -23,26 +23,48 @@ BEGIN
 END $$
 
 -- FIXED: the route date is a local date, so convert before comparing.
--- The date range is turned into UTC first, which keeps the filter on the raw
--- column (an index on scheduled_at_utc can still be used).
+-- The first version of this fix used a fixed UTC offset per office, which is wrong for
+-- half the year: San Diego and Dallas move their clocks, Phoenix does not. Each office
+-- now has a named time zone and the conversion uses the time zone tables
+-- (load legacy/mysql_time_zones.sql once, or the full tables with mysql_tzinfo_to_sql).
+ALTER TABLE branches ADD COLUMN time_zone VARCHAR(40) NULL $$
+UPDATE branches SET time_zone = CASE branch_id
+    WHEN 1 THEN 'America/Phoenix' WHEN 2 THEN 'America/Chicago' WHEN 3 THEN 'America/Los_Angeles' END $$
+
+-- local date and time at an office -> UTC
+DROP FUNCTION IF EXISTS fn_local_to_utc $$
+CREATE FUNCTION fn_local_to_utc(p_branch_id INT, p_local DATETIME) RETURNS DATETIME
+READS SQL DATA
+BEGIN
+    DECLARE v_tz VARCHAR(40);
+    DECLARE v_utc DATETIME;
+    SELECT time_zone INTO v_tz FROM branches WHERE branch_id = p_branch_id;
+    IF v_tz IS NULL THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Unknown branch_id or branch has no time zone';
+    END IF;
+    SET v_utc = CONVERT_TZ(p_local, v_tz, '+00:00');
+    IF v_utc IS NULL THEN
+        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Time zone tables are not loaded (run legacy/mysql_time_zones.sql)';
+    END IF;
+    RETURN v_utc;
+END $$
+
+-- The local day is turned into a UTC range first, which keeps the filter on the raw
+-- column (an index on scheduled_at_utc can still be used). Both ends are converted
+-- separately, so the day the clocks change is 23 or 25 hours long, as it should be.
 DROP PROCEDURE IF EXISTS usp_daily_route_v2 $$
 CREATE PROCEDURE usp_daily_route_v2(IN p_branch_id INT, IN p_route_date DATE)
 BEGIN
-    DECLARE v_offset INT;
+    DECLARE v_tz VARCHAR(40);
     DECLARE v_from_utc DATETIME;
     DECLARE v_to_utc DATETIME;
 
-    SELECT utc_offset_hours INTO v_offset FROM branches WHERE branch_id = p_branch_id;
-    IF v_offset IS NULL THEN
-        SIGNAL SQLSTATE '45000' SET MESSAGE_TEXT = 'Unknown branch_id';
-    END IF;
-
-    -- local midnight to local midnight, expressed in UTC
-    SET v_from_utc = TIMESTAMP(p_route_date) - INTERVAL v_offset HOUR;
-    SET v_to_utc   = v_from_utc + INTERVAL 1 DAY;
+    SET v_from_utc = fn_local_to_utc(p_branch_id, TIMESTAMP(p_route_date));
+    SET v_to_utc   = fn_local_to_utc(p_branch_id, TIMESTAMP(p_route_date + INTERVAL 1 DAY));
+    SELECT time_zone INTO v_tz FROM branches WHERE branch_id = p_branch_id;
 
     SELECT a.appointment_id, t.tech_name, c.first_name, c.last_name, s.service_name,
-           a.scheduled_at_utc + INTERVAL v_offset HOUR AS local_time
+           CONVERT_TZ(a.scheduled_at_utc, '+00:00', v_tz) AS local_time
     FROM appointments a
     JOIN customers c     ON c.customer_id = a.customer_id
     JOIN technicians t   ON t.tech_id = a.tech_id

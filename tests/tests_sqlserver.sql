@@ -152,5 +152,24 @@ FROM (SELECT
          WHERE c.branch_id = 3 AND a.scheduled_at_utc >= '2026-12-15 08:00:00'
            AND a.scheduled_at_utc < '2026-12-16 08:00:00' AND a.status <> 'cancelled') AS fixed_jobs) x;
 
+-- 6. Daylight saving: San Diego moves its clocks, Phoenix does not
+INSERT INTO dbo.test_results (test, result, detail)
+SELECT 'San Diego midnight is 07:00 UTC in July, 08:00 UTC in December',
+       CASE WHEN s = '2026-07-15 07:00:00' AND w = '2026-12-15 08:00:00' THEN 'PASS' ELSE 'FAIL' END,
+       CONCAT(CONVERT(VARCHAR(19), s, 120), ' / ', CONVERT(VARCHAR(19), w, 120))
+FROM (SELECT dbo.fn_local_to_utc(3, '2026-07-15 00:00:00') AS s, dbo.fn_local_to_utc(3, '2026-12-15 00:00:00') AS w) x;
+
+INSERT INTO dbo.test_results (test, result, detail)
+SELECT 'Phoenix midnight is 07:00 UTC all year',
+       CASE WHEN s = '2026-07-15 07:00:00' AND w = '2026-12-15 07:00:00' THEN 'PASS' ELSE 'FAIL' END,
+       CONCAT(CONVERT(VARCHAR(19), s, 120), ' / ', CONVERT(VARCHAR(19), w, 120))
+FROM (SELECT dbo.fn_local_to_utc(1, '2026-07-15 00:00:00') AS s, dbo.fn_local_to_utc(1, '2026-12-15 00:00:00') AS w) x;
+
+INSERT INTO dbo.test_results (test, result, detail)
+SELECT 'route day when the clocks go back (1 Nov 2026) is 25 hours in Dallas',
+       CASE WHEN h = 25 THEN 'PASS' ELSE 'FAIL' END, CONCAT(h, ' hours')
+FROM (SELECT DATEDIFF(HOUR, dbo.fn_local_to_utc(2, '2026-11-01 00:00:00'),
+                            dbo.fn_local_to_utc(2, '2026-11-02 00:00:00')) AS h) x;
+
 SELECT test_no, test, result, detail FROM dbo.test_results ORDER BY test_no;
 GO
